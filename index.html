@@ -3,23 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MD Nadim Mahmud Jewel — Product Manager &amp; EV/Caravan Engineering Lead</title>
+  <title>MD Nadim Mahmud Jewel — Product Manager &amp; New Energy Automotive Engineering Lead</title>
   <style>
     :root {
-      --navy: #070d19;
-      --navy-mid: #0f172a;
-      --slate: #1e293b;
-      --accent: #2563eb;
-      --accent-glow: #38bdf8;
-      --accent-light: #eff6ff;
-      --gold: #b45309;
-      --gold-light: #fef3c7;
-      --text: #334155;
-      --muted: #64748b;
-      --bg: #f1f5f9;
-      --white: #ffffff;
-      --border: rgba(226, 232, 240, 0.9);
-      --glass-bg: rgba(255, 255, 255, 0.88);
+      /* Eye-Comfortable Mist Sage & Slate Green-Energy Automotive Palette */
+      --navy: #061316;
+      --navy-mid: #0b2226;
+      --slate: #163036;
+      --accent: #0f766e;         /* Deep Automotive Emerald-Teal */
+      --accent-dark: #115e59;
+      --accent-glow: #10b981;    /* Clean EV Green Pulse */
+      --accent-sky: #0284c7;     /* Precision Tech Blue */
+      --accent-light: #e6f4f1;
+      --gold: #9a6700;
+      --gold-light: #fef7e0;
+      --text: #1f3337;
+      --muted: #4b656a;
+      --bg: #e7efed;             /* Soft Mist Sage — zero harsh white glare */
+      --surface: #f2f7f5;        /* Eye-comfort warm-cool sage tint for cards */
+      --surface-alt: #dde8e5;
+      --border: rgba(15, 118, 110, 0.16);
+      --glass-bg: rgba(242, 247, 245, 0.9);
       --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
@@ -29,21 +33,21 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at 12% 18%, rgba(37, 99, 235, 0.06) 0%, transparent 42%),
-        radial-gradient(circle at 88% 55%, rgba(56, 189, 248, 0.07) 0%, transparent 45%),
-        radial-gradient(circle at 30% 85%, rgba(15, 23, 42, 0.04) 0%, transparent 40%),
+        radial-gradient(circle at 10% 15%, rgba(16, 185, 129, 0.08) 0%, transparent 44%),
+        radial-gradient(circle at 88% 48%, rgba(2, 132, 199, 0.07) 0%, transparent 46%),
+        radial-gradient(circle at 32% 85%, rgba(15, 118, 110, 0.07) 0%, transparent 42%),
         var(--bg);
       background-attachment: fixed;
-      line-height: 1.65;
+      line-height: 1.66;
       overflow-x: hidden;
     }
 
-    /* Subtle CAD blueprint dot grid across page background */
+    /* Subtle CAD Engineering Grid across soft sage background */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
-      background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+      background-image: radial-gradient(rgba(15, 118, 110, 0.11) 1px, transparent 1px);
       background-size: 28px 28px;
       pointer-events: none;
       z-index: -1;
@@ -51,14 +55,14 @@
 
     /* Top Navigation & Language Switcher */
     header {
-      background: rgba(7, 13, 25, 0.9);
+      background: rgba(6, 19, 22, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      color: var(--white);
+      color: #f0fdf4;
       position: sticky;
       top: 0;
       z-index: 100;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.16);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.22);
     }
     .nav-container {
       max-width: 1140px;
@@ -74,19 +78,19 @@
       font-weight: 800;
       font-size: 1.05rem;
       letter-spacing: 0.6px;
-      color: var(--white);
+      color: #f0fdf4;
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.55rem;
     }
     .brand-dot {
-      width: 8px;
-      height: 8px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
       background: var(--accent-glow);
       box-shadow: 0 0 10px var(--accent-glow);
     }
-    .brand span { color: #60a5fa; }
+    .brand span { color: #34d399; }
     .nav-controls {
       display: flex;
       align-items: center;
@@ -98,9 +102,9 @@
       gap: 0.35rem;
     }
     .lang-btn {
-      background: rgba(255,255,255,0.07);
+      background: rgba(240, 253, 244, 0.07);
       color: #cbd5e1;
-      border: 1px solid rgba(255,255,255,0.14);
+      border: 1px solid rgba(16, 185, 129, 0.22);
       padding: 0.35rem 0.7rem;
       border-radius: 6px;
       cursor: pointer;
@@ -110,14 +114,14 @@
     }
     .lang-btn:hover, .lang-btn.active {
       background: var(--accent);
-      color: var(--white);
-      border-color: var(--accent);
-      box-shadow: 0 0 14px rgba(37, 99, 235, 0.45);
+      color: #f0fdf4;
+      border-color: var(--accent-glow);
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.38);
     }
     .pdf-btn {
-      background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
-      color: #ffffff;
-      border: 1px solid rgba(147, 197, 253, 0.45);
+      background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+      color: #f0fdf4;
+      border: 1px solid rgba(52, 211, 153, 0.45);
       padding: 0.4rem 0.9rem;
       border-radius: 7px;
       cursor: pointer;
@@ -126,22 +130,22 @@
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+      box-shadow: 0 4px 14px rgba(15, 118, 110, 0.35);
       transition: transform 0.25s var(--ease-editorial), box-shadow 0.25s var(--ease-editorial);
     }
     .pdf-btn:hover {
       transform: translateY(-1px);
-      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
     }
 
-    /* Futuristic Animated Hero Section */
+    /* Green Energy & Automotive Hero Section */
     .hero {
       position: relative;
-      background: radial-gradient(ellipse at 20% 20%, #132347 0%, #091122 55%, #050914 100%);
-      color: var(--white);
-      padding: 4.8rem 1.5rem 4.5rem;
+      background: radial-gradient(ellipse at 18% 22%, #0d3336 0%, #081c20 55%, #051114 100%);
+      color: #f0fdf4;
+      padding: 4.6rem 1.5rem 4.3rem;
       overflow: hidden;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.25);
     }
     #hero-canvas {
       position: absolute;
@@ -153,14 +157,14 @@
     }
     .hero-aurora {
       position: absolute;
-      width: 520px;
-      height: 520px;
+      width: 540px;
+      height: 540px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(37, 99, 235, 0.24) 0%, rgba(56, 189, 248, 0.08) 45%, transparent 70%);
-      top: -140px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.22) 0%, rgba(2, 132, 199, 0.1) 48%, transparent 70%);
+      top: -150px;
       right: -80px;
-      filter: blur(28px);
-      animation: auroraFloat 12s ease-in-out infinite alternate;
+      filter: blur(30px);
+      animation: auroraFloat 13s ease-in-out infinite alternate;
       pointer-events: none;
     }
     @keyframes auroraFloat {
@@ -181,9 +185,9 @@
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      background: rgba(37, 99, 235, 0.2);
-      border: 1px solid rgba(96, 165, 250, 0.5);
-      color: #93c5fd;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
       padding: 0.35rem 0.95rem;
       border-radius: 999px;
       font-size: 0.82rem;
@@ -192,20 +196,21 @@
       backdrop-filter: blur(8px);
     }
     .hero h1 {
-      font-size: 2.4rem;
+      font-size: 2.35rem;
       line-height: 1.18;
       margin-bottom: 1.1rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      background: linear-gradient(180deg, #ffffff 30%, #cbd5e1 100%);
+      background: linear-gradient(180deg, #f0fdf4 30%, #a7f3d0 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .hero p {
-      color: #cbd5e1;
-      font-size: 1.04rem;
-      margin-bottom: 1.85rem;
-      max-width: 610px;
+      color: #d1fae5;
+      font-size: 1.03rem;
+      margin-bottom: 1.8rem;
+      max-width: 615px;
+      opacity: 0.92;
     }
     .hero-actions {
       display: flex;
@@ -213,23 +218,23 @@
       flex-wrap: wrap;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-      color: var(--white);
+      background: linear-gradient(135deg, #10b981 0%, #0f766e 100%);
+      color: #f0fdf4;
       padding: 0.78rem 1.55rem;
       border-radius: 9px;
       text-decoration: none;
       font-weight: 600;
-      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.34);
       transition: transform 0.25s var(--ease-editorial), box-shadow 0.25s var(--ease-editorial);
     }
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(56, 189, 248, 0.45);
+      box-shadow: 0 12px 28px rgba(52, 211, 153, 0.42);
     }
     .btn-outline {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      color: var(--white);
+      background: rgba(240, 253, 244, 0.06);
+      border: 1px solid rgba(110, 231, 183, 0.34);
+      color: #ecfdf5;
       padding: 0.78rem 1.5rem;
       border-radius: 9px;
       text-decoration: none;
@@ -238,8 +243,8 @@
       transition: background 0.25s var(--ease-editorial), border-color 0.25s var(--ease-editorial);
     }
     .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: #60a5fa;
+      background: rgba(16, 185, 129, 0.14);
+      border-color: #34d399;
     }
     .profile-card {
       text-align: center;
@@ -250,8 +255,8 @@
       display: inline-block;
       padding: 5px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #38bdf8, #2563eb, #818cf8);
-      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.42);
+      background: linear-gradient(135deg, #34d399, #0f766e, #0284c7);
+      box-shadow: 0 12px 32px rgba(16, 185, 129, 0.35);
     }
     .profile-photo {
       width: 146px;
@@ -260,13 +265,13 @@
       object-position: top center;
       border-radius: 50%;
       display: block;
-      background: #ffffff;
+      background: #e7efed;
     }
     .hero-stats {
-      background: rgba(15, 23, 42, 0.65);
+      background: rgba(8, 28, 32, 0.72);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(96, 165, 250, 0.24);
+      border: 1px solid rgba(52, 211, 153, 0.25);
       border-radius: 16px;
       padding: 1.4rem;
       display: grid;
@@ -275,14 +280,14 @@
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
     }
     .stat-box h3 {
-      font-size: 1.48rem;
-      color: #60a5fa;
+      font-size: 1.45rem;
+      color: #34d399;
       margin-bottom: 0.15rem;
       font-weight: 800;
     }
     .stat-box span {
       font-size: 0.82rem;
-      color: #cbd5e1;
+      color: #d1fae5;
       display: block;
       line-height: 1.35;
     }
@@ -291,10 +296,10 @@
     section {
       max-width: 1140px;
       margin: 0 auto;
-      padding: 4rem 1.5rem;
+      padding: 3.8rem 1.5rem;
     }
     .section-title {
-      font-size: 1.78rem;
+      font-size: 1.76rem;
       color: var(--navy-mid);
       margin-bottom: 0.45rem;
       font-weight: 800;
@@ -302,15 +307,15 @@
     }
     .section-sub {
       color: var(--muted);
-      margin-bottom: 2.2rem;
-      max-width: 740px;
+      margin-bottom: 2.15rem;
+      max-width: 760px;
       font-size: 1rem;
     }
 
     /* Editorial Scroll-Reveal Animations */
     .reveal-up {
       opacity: 0;
-      transform: translateY(24px);
+      transform: translateY(22px);
       transition: opacity 0.8s var(--ease-editorial), transform 0.8s var(--ease-editorial);
       will-change: opacity, transform;
     }
@@ -319,15 +324,15 @@
       transform: translateY(0);
     }
 
-    /* Engineering Origin Story Banner */
+    /* Career Overview Narrative Banner */
     .bio-banner {
       background: var(--glass-bg);
       backdrop-filter: blur(14px);
-      border: 1px solid rgba(37, 99, 235, 0.22);
+      border: 1px solid var(--border);
       border-left: 5px solid var(--accent);
       border-radius: 14px;
       padding: 2rem 2.2rem;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+      box-shadow: 0 10px 30px rgba(6, 19, 22, 0.05);
     }
     .bio-banner-tag {
       display: inline-block;
@@ -339,7 +344,7 @@
       margin-bottom: 0.5rem;
     }
     .bio-banner h2 {
-      font-size: 1.48rem;
+      font-size: 1.46rem;
       color: var(--navy-mid);
       margin-bottom: 0.75rem;
       font-weight: 800;
@@ -347,14 +352,14 @@
     .bio-banner p {
       font-size: 0.98rem;
       color: var(--text);
-      line-height: 1.75;
+      line-height: 1.76;
     }
 
-    /* 3-Pillar & Academic Glass Grid */
-    .grid-3 {
+    /* Grids & Eye-Comfort Cards */
+    .grid-4 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.35rem;
     }
     .grid-2 {
       display: grid;
@@ -367,19 +372,19 @@
       -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 1.8rem;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+      padding: 1.65rem;
+      box-shadow: 0 8px 24px rgba(6, 19, 22, 0.045);
       transition: transform 0.35s var(--ease-editorial), box-shadow 0.35s var(--ease-editorial), border-color 0.35s var(--ease-editorial);
     }
     .card:hover {
       transform: translateY(-4px);
-      border-color: rgba(37, 99, 235, 0.35);
-      box-shadow: 0 16px 36px rgba(37, 99, 235, 0.09);
+      border-color: rgba(15, 118, 110, 0.38);
+      box-shadow: 0 16px 36px rgba(15, 118, 110, 0.1);
     }
     .card-tag {
       color: var(--accent);
       font-weight: 700;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       margin-bottom: 0.55rem;
@@ -387,18 +392,78 @@
     }
     .card h3 {
       color: var(--navy-mid);
-      font-size: 1.18rem;
-      margin-bottom: 0.7rem;
+      font-size: 1.14rem;
+      margin-bottom: 0.65rem;
       font-weight: 700;
     }
-    .card p { font-size: 0.94rem; color: var(--text); }
+    .card p { font-size: 0.93rem; color: var(--text); }
+
+    /* Experience Timeline with Core Ability Tag */
+    .timeline-item {
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      border-left: 4px solid var(--accent);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 0 13px 13px 0;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.15rem;
+      box-shadow: 0 6px 20px rgba(6, 19, 22, 0.04);
+      transition: transform 0.3s var(--ease-editorial), border-color 0.3s var(--ease-editorial);
+    }
+    .timeline-item:hover {
+      transform: translateX(4px);
+      border-color: rgba(15, 118, 110, 0.4);
+    }
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+    .timeline-item h4 {
+      color: var(--navy-mid);
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+    .timeline-period {
+      display: inline-block;
+      background: var(--surface-alt);
+      color: var(--navy-mid);
+      border: 1px solid rgba(15, 118, 110, 0.22);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.2rem 0.68rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .timeline-meta {
+      font-size: 0.88rem;
+      color: var(--accent-dark);
+      font-weight: 600;
+      margin-bottom: 0.55rem;
+    }
+    .ability-pill {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      border: 1px solid rgba(15, 118, 110, 0.26);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 5px;
+      margin-bottom: 0.6rem;
+    }
 
     /* Academic & Honors Badges */
     .gpa-pill {
       display: inline-block;
       background: var(--accent-light);
-      color: var(--accent);
-      border: 1px solid rgba(37, 99, 235, 0.25);
+      color: var(--accent-dark);
+      border: 1px solid rgba(15, 118, 110, 0.25);
       font-weight: 700;
       font-size: 0.82rem;
       padding: 0.25rem 0.75rem;
@@ -409,7 +474,7 @@
       display: inline-block;
       background: var(--gold-light);
       color: var(--gold);
-      border: 1px solid rgba(180, 83, 9, 0.28);
+      border: 1px solid rgba(154, 103, 0, 0.28);
       font-weight: 700;
       font-size: 0.82rem;
       padding: 0.25rem 0.75rem;
@@ -427,18 +492,18 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.045);
+      box-shadow: 0 6px 20px rgba(6, 19, 22, 0.05);
       transition: transform 0.35s var(--ease-editorial), box-shadow 0.35s var(--ease-editorial);
       cursor: zoom-in;
     }
     .cert-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(37, 99, 235, 0.4);
-      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+      border-color: rgba(15, 118, 110, 0.45);
+      box-shadow: 0 14px 30px rgba(6, 19, 22, 0.11);
     }
     .cert-thumb {
       aspect-ratio: 4 / 3;
-      background: #0f172a;
+      background: #081c20;
       overflow: hidden;
       position: relative;
     }
@@ -468,36 +533,6 @@
       display: block;
     }
 
-    /* Track Record */
-    .timeline-item {
-      background: var(--glass-bg);
-      backdrop-filter: blur(12px);
-      border-left: 4px solid var(--accent);
-      border-top: 1px solid var(--border);
-      border-right: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      border-radius: 0 12px 12px 0;
-      padding: 1.5rem 1.75rem;
-      margin-bottom: 1.15rem;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.035);
-      transition: transform 0.3s var(--ease-editorial), border-color 0.3s var(--ease-editorial);
-    }
-    .timeline-item:hover {
-      transform: translateX(4px);
-      border-color: rgba(37, 99, 235, 0.35);
-    }
-    .timeline-item h4 {
-      color: var(--navy-mid);
-      font-size: 1.12rem;
-      margin-bottom: 0.25rem;
-    }
-    .timeline-meta {
-      font-size: 0.86rem;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 0.6rem;
-    }
-
     /* Editorial Curtain-Reveal Photo Gallery */
     .gallery-grid {
       display: grid;
@@ -510,20 +545,20 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.055);
+      box-shadow: 0 10px 28px rgba(6, 19, 22, 0.055);
       display: flex;
       flex-direction: column;
       transition: transform 0.4s var(--ease-editorial), box-shadow 0.4s var(--ease-editorial), border-color 0.4s var(--ease-editorial);
     }
     .photo-card:hover {
       transform: translateY(-5px);
-      border-color: rgba(37, 99, 235, 0.4);
-      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.11);
+      border-color: rgba(15, 118, 110, 0.42);
+      box-shadow: 0 18px 40px rgba(6, 19, 22, 0.12);
     }
     .photo-frame {
       position: relative;
       overflow: hidden;
-      background: #0b1220;
+      background: #081c20;
       aspect-ratio: 16 / 11;
       clip-path: inset(8% 0% 8% 0% round 6px);
       opacity: 0.35;
@@ -552,7 +587,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.16) 50%, transparent 70%);
+      background: linear-gradient(120deg, transparent 30%, rgba(240, 253, 244, 0.16) 50%, transparent 70%);
       transform: translateX(-100%);
       transition: transform 0.75s var(--ease-editorial);
       pointer-events: none;
@@ -568,7 +603,7 @@
       display: inline-block;
       font-size: 0.73rem;
       font-weight: 700;
-      color: var(--accent);
+      color: var(--accent-dark);
       background: var(--accent-light);
       padding: 0.22rem 0.65rem;
       border-radius: 5px;
@@ -592,7 +627,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(7, 13, 25, 0.93);
+      background: rgba(6, 19, 22, 0.94);
       backdrop-filter: blur(8px);
       z-index: 9999;
       align-items: center;
@@ -612,16 +647,16 @@
     .contact-box {
       position: relative;
       overflow: hidden;
-      background: radial-gradient(circle at 85% 20%, #172a54 0%, #091122 65%);
-      color: var(--white);
+      background: radial-gradient(circle at 85% 20%, #0f3b3e 0%, #07191d 68%);
+      color: #f0fdf4;
       border-radius: 18px;
       padding: 3rem 2rem;
       text-align: center;
-      border: 1px solid rgba(96, 165, 250, 0.25);
-      box-shadow: 0 20px 45px rgba(7, 13, 25, 0.22);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      box-shadow: 0 20px 45px rgba(6, 19, 22, 0.22);
     }
     .contact-box h2 { font-size: 1.85rem; margin-bottom: 0.75rem; }
-    .contact-box p { color: #cbd5e1; max-width: 640px; margin: 0 auto 1.85rem; }
+    .contact-box p { color: #d1fae5; max-width: 650px; margin: 0 auto 1.85rem; }
     .contact-grid {
       display: flex;
       justify-content: center;
@@ -630,16 +665,16 @@
       font-size: 0.95rem;
     }
     .contact-pill {
-      background: rgba(255,255,255,0.08);
+      background: rgba(240, 253, 244, 0.08);
       backdrop-filter: blur(8px);
       padding: 0.78rem 1.35rem;
       border-radius: 10px;
-      border: 1px solid rgba(255,255,255,0.18);
-      color: var(--white);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      color: #f0fdf4;
       text-decoration: none;
     }
     .contact-pill a {
-      color: #93c5fd;
+      color: #6ee7b7;
       text-decoration: none;
     }
 
@@ -667,41 +702,41 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(147, 197, 253, 0.32);
-      color: #e2e8f0;
+      background: rgba(240, 253, 244, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.34);
+      color: #ecfdf5;
       padding: 0.3rem 0.78rem;
       border-radius: 7px;
       font-size: 0.8rem;
       font-weight: 600;
     }
     .vision-banner {
-      background: linear-gradient(135deg, rgba(15, 23, 42, 0.96) 0%, rgba(23, 42, 84, 0.94) 100%);
-      color: #ffffff;
+      background: linear-gradient(135deg, #092226 0%, #0e363a 100%);
+      color: #f0fdf4;
       border-radius: 14px;
       padding: 1.85rem 2.1rem;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      box-shadow: 0 12px 32px rgba(6, 19, 22, 0.12);
       margin-top: 1.25rem;
     }
     .vision-banner-tag {
       display: inline-block;
       font-size: 0.76rem;
       font-weight: 700;
-      color: #38bdf8;
+      color: #34d399;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       margin-bottom: 0.45rem;
     }
     .vision-banner h3 {
       font-size: 1.32rem;
-      color: #ffffff;
+      color: #f0fdf4;
       margin-bottom: 0.6rem;
       font-weight: 800;
     }
     .vision-banner p {
       font-size: 0.95rem;
-      color: #cbd5e1;
+      color: #d1fae5;
       line-height: 1.72;
     }
 
@@ -711,13 +746,13 @@
     @media print {
       @page {
         size: A4 portrait;
-        margin: 9mm 11mm;
+        margin: 8mm 10mm;
       }
       body {
         background: #ffffff !important;
         color: #1e293b !important;
-        font-size: 9pt !important;
-        line-height: 1.38 !important;
+        font-size: 8.6pt !important;
+        line-height: 1.34 !important;
       }
       body::before, header, #hero-canvas, .hero-aurora, .hero-actions, .lightbox {
         display: none !important;
@@ -730,159 +765,161 @@
       }
       .hero {
         background: #ffffff !important;
-        color: #0f172a !important;
-        padding: 0 0 8px 0 !important;
-        border-bottom: 2px solid #0f172a !important;
-        margin-bottom: 8px !important;
+        color: #0b2226 !important;
+        padding: 0 0 6px 0 !important;
+        border-bottom: 2px solid #0f766e !important;
+        margin-bottom: 6px !important;
       }
       .hero-inner {
         display: flex !important;
         justify-content: space-between !important;
         align-items: center !important;
-        gap: 12px !important;
+        gap: 10px !important;
       }
       .badge {
-        background: #eff6ff !important;
-        color: #1d4ed8 !important;
-        border: 1px solid #bfdbfe !important;
-        padding: 2px 8px !important;
-        font-size: 7.5pt !important;
-        margin-bottom: 3px !important;
+        background: #e6f4f1 !important;
+        color: #0f766e !important;
+        border: 1px solid #99f6e4 !important;
+        padding: 1px 7px !important;
+        font-size: 7.3pt !important;
+        margin-bottom: 2px !important;
       }
       .hero h1 {
         background: none !important;
-        -webkit-text-fill-color: #0f172a !important;
-        color: #0f172a !important;
-        font-size: 15pt !important;
-        margin-bottom: 3px !important;
+        -webkit-text-fill-color: #0b2226 !important;
+        color: #0b2226 !important;
+        font-size: 14pt !important;
+        margin-bottom: 2px !important;
       }
       .hero p {
         color: #334155 !important;
-        font-size: 8.5pt !important;
+        font-size: 8.1pt !important;
         margin-bottom: 0 !important;
       }
-      .profile-card { margin-bottom: 4px !important; }
+      .profile-card { margin-bottom: 3px !important; }
       .profile-ring { background: none !important; padding: 0 !important; box-shadow: none !important; }
       .profile-photo {
-        width: 72px !important;
-        height: 72px !important;
-        border: 1.5px solid #0f172a !important;
+        width: 66px !important;
+        height: 66px !important;
+        border: 1.5px solid #0f766e !important;
       }
       .hero-stats {
-        background: #f8fafc !important;
+        background: #f2f7f5 !important;
         border: 1px solid #cbd5e1 !important;
-        padding: 5px 8px !important;
-        gap: 5px !important;
+        padding: 4px 7px !important;
+        gap: 4px !important;
         box-shadow: none !important;
       }
-      .stat-box h3 { font-size: 10pt !important; color: #1d4ed8 !important; }
-      .stat-box span { font-size: 7pt !important; color: #334155 !important; }
+      .stat-box h3 { font-size: 9.5pt !important; color: #0f766e !important; }
+      .stat-box span { font-size: 6.8pt !important; color: #334155 !important; }
 
       section {
-        padding: 6px 0 !important;
+        padding: 4px 0 !important;
         max-width: 100% !important;
       }
-      .meta-pills { margin-top: 4px !important; gap: 4px !important; }
+      .meta-pills { margin-top: 3px !important; gap: 4px !important; }
       .meta-pill {
-        background: #f1f5f9 !important;
-        color: #0f172a !important;
+        background: #f2f7f5 !important;
+        color: #0b2226 !important;
         border: 1px solid #cbd5e1 !important;
         padding: 1px 6px !important;
-        font-size: 7.2pt !important;
+        font-size: 7pt !important;
       }
       .bio-banner {
-        background: #f8fafc !important;
-        padding: 7px 10px !important;
+        background: #f2f7f5 !important;
+        padding: 6px 9px !important;
         box-shadow: none !important;
         break-inside: avoid;
       }
-      .bio-banner h2 { font-size: 10.5pt !important; margin-bottom: 2px !important; }
-      .bio-banner p { font-size: 8.2pt !important; line-height: 1.38 !important; }
+      .bio-banner h2 { font-size: 10pt !important; margin-bottom: 2px !important; }
+      .bio-banner p { font-size: 7.9pt !important; line-height: 1.34 !important; }
       .vision-banner {
-        background: #f8fafc !important;
-        color: #0f172a !important;
-        border: 1px solid #93c5fd !important;
-        border-left: 4px solid #2563eb !important;
-        padding: 7px 10px !important;
-        margin-top: 6px !important;
+        background: #f2f7f5 !important;
+        color: #0b2226 !important;
+        border: 1px solid #99f6e4 !important;
+        border-left: 4px solid #0f766e !important;
+        padding: 6px 9px !important;
+        margin-top: 5px !important;
         box-shadow: none !important;
         break-inside: avoid;
       }
-      .vision-banner-tag { color: #1d4ed8 !important; margin-bottom: 2px !important; }
-      .vision-banner h3 { color: #0f172a !important; font-size: 10pt !important; margin-bottom: 2px !important; }
-      .vision-banner p { color: #334155 !important; font-size: 8.1pt !important; line-height: 1.36 !important; }
+      .vision-banner-tag { color: #0f766e !important; margin-bottom: 1px !important; }
+      .vision-banner h3 { color: #0b2226 !important; font-size: 9.6pt !important; margin-bottom: 1px !important; }
+      .vision-banner p { color: #334155 !important; font-size: 7.8pt !important; line-height: 1.32 !important; }
 
       .section-title {
-        font-size: 11pt !important;
+        font-size: 10.5pt !important;
         border-bottom: 1px solid #cbd5e1 !important;
         padding-bottom: 2px !important;
-        margin-bottom: 5px !important;
+        margin-bottom: 4px !important;
       }
       .section-sub { display: none !important; }
 
-      .grid-3 {
-        grid-template-columns: repeat(3, 1fr) !important;
-        gap: 7px !important;
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 6px !important;
       }
       .grid-2 {
         grid-template-columns: repeat(2, 1fr) !important;
-        gap: 7px !important;
+        gap: 6px !important;
       }
       .card {
         background: #ffffff !important;
         border: 1px solid #cbd5e1 !important;
-        padding: 7px 9px !important;
+        padding: 6px 8px !important;
         box-shadow: none !important;
         break-inside: avoid;
       }
-      .card h3 { font-size: 9.2pt !important; margin-bottom: 2px !important; }
-      .card p { font-size: 8pt !important; }
-      .gpa-pill, .award-pill { padding: 1px 6px !important; font-size: 7.5pt !important; margin: 2px 0 4px !important; }
+      .card h3 { font-size: 8.9pt !important; margin-bottom: 2px !important; }
+      .card p { font-size: 7.7pt !important; }
+      .gpa-pill, .award-pill { padding: 1px 5px !important; font-size: 7.2pt !important; margin: 2px 0 3px !important; }
 
       .cert-strip, #gallery {
         display: none !important;
       }
       .print-note {
         display: block !important;
-        background: #f8fafc !important;
+        background: #f2f7f5 !important;
         border: 1px dashed #94a3b8 !important;
         border-radius: 6px !important;
-        padding: 5px 9px !important;
-        margin-top: 6px !important;
-        font-size: 7.8pt !important;
+        padding: 4px 8px !important;
+        margin-top: 5px !important;
+        font-size: 7.5pt !important;
         color: #334155 !important;
       }
 
       .timeline-item {
         background: #ffffff !important;
-        padding: 5px 9px !important;
-        margin-bottom: 5px !important;
+        padding: 4px 8px !important;
+        margin-bottom: 4px !important;
         box-shadow: none !important;
         break-inside: avoid;
       }
-      .timeline-item h4 { font-size: 9.4pt !important; }
-      .timeline-meta { font-size: 7.8pt !important; margin-bottom: 2px !important; }
-      .timeline-item p { font-size: 8pt !important; }
+      .timeline-item h4 { font-size: 9pt !important; }
+      .timeline-period { font-size: 7.2pt !important; padding: 1px 5px !important; }
+      .timeline-meta { font-size: 7.5pt !important; margin-bottom: 2px !important; }
+      .ability-pill { font-size: 7pt !important; padding: 1px 5px !important; margin-bottom: 2px !important; }
+      .timeline-item p { font-size: 7.7pt !important; }
 
       .contact-box {
-        background: #f8fafc !important;
-        color: #0f172a !important;
-        border: 1.5px solid #0f172a !important;
-        padding: 7px 10px !important;
+        background: #f2f7f5 !important;
+        color: #0b2226 !important;
+        border: 1.5px solid #0f766e !important;
+        padding: 6px 9px !important;
         box-shadow: none !important;
         break-inside: avoid;
       }
-      .contact-box h2 { font-size: 10.5pt !important; margin-bottom: 2px !important; }
+      .contact-box h2 { font-size: 10pt !important; margin-bottom: 2px !important; }
       .contact-box p { display: none !important; }
       .contact-pill {
         background: #ffffff !important;
-        color: #0f172a !important;
+        color: #0b2226 !important;
         border: 1px solid #cbd5e1 !important;
-        padding: 2px 7px !important;
-        font-size: 8pt !important;
+        padding: 2px 6px !important;
+        font-size: 7.7pt !important;
       }
-      .contact-pill a { color: #1d4ed8 !important; }
-      footer { padding: 5px 0 0 0 !important; font-size: 7.2pt !important; }
+      .contact-pill a { color: #0f766e !important; }
+      footer { padding: 4px 0 0 0 !important; font-size: 7pt !important; }
     }
   </style>
 </head>
@@ -907,7 +944,7 @@
     </div>
   </header>
 
-  <!-- Hero with Interactive CAD Mesh Canvas -->
+  <!-- Hero with Green Energy & Automotive CAD Mesh Canvas -->
   <div class="hero">
     <canvas id="hero-canvas"></canvas>
     <div class="hero-aurora"></div>
@@ -915,7 +952,7 @@
       <div>
         <div class="badge" data-i18n="badge">Product Manager • Mechanical Engineer • Global Trade Lead</div>
         <h1 data-i18n="hero_title">Bridging Chinese Factory R&amp;D, CAD Design &amp; Global Markets</h1>
-        <p data-i18n="hero_desc">Dual-degree Mechanical &amp; Marine Engineer with 7+ years in China across Micro EVs &amp; LSVs (2/3/4-wheelers, 3-wheeler cargo vans, golf carts), caravans, LFP batteries, and B2B expansion in Europe, South Asia, and Southeast Asia.</p>
+        <p data-i18n="hero_desc">Dual-degree Mechanical &amp; Marine Engineer with 10 years of combined field engineering in Bangladesh and new energy manufacturing &amp; global trade leadership in China across Micro EVs &amp; LSVs (2/3/4-wheelers, 3-wheeler cargo vans, golf carts), caravans, and LFP battery systems.</p>
         <div class="hero-actions">
           <a href="#contact" class="btn-primary" data-i18n="btn_hire">Discuss a Role or Project</a>
           <a href="#academics" class="btn-outline" data-i18n="btn_explore">View Credentials &amp; Track Record</a>
@@ -946,85 +983,120 @@
             <span data-i18n="stat3">English, Chinese, Bangla, Hindi, Urdu</span>
           </div>
           <div class="stat-box">
-            <h3>3D CAD</h3>
-            <span data-i18n="stat4">SolidWorks, Inventor, ANSYS &amp; CKD Setups</span>
+            <h3>10 Years</h3>
+            <span data-i18n="stat4">2016–2026 Verified Field, R&amp;D &amp; Export Track</span>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Engineering Origin & "Why China" Bio + Long-Term Team Vision -->
+  <!-- Portfolio Career Overview & Long-Term Team Vision -->
   <section id="story" style="padding-bottom: 1.5rem;" class="reveal-up">
     <div class="bio-banner">
-      <span class="bio-banner-tag" data-i18n="bio_tag">Engineering Journey • From Field Service to Chinese Manufacturing R&amp;D</span>
-      <h2 data-i18n="bio_title">Why I Built My Engineering Career in China</h2>
-      <p data-i18n="bio_desc">My technical foundation began with a 4-year Marine Engineering Diploma in Bangladesh (CGPA 3.40/4.00), followed by hands-on corporate engineering roles at Meghna Group of Industries (Marine Dockyard Engineer) and AKIJ Motors (Automobile Service Engineer &amp; After-Sales Service Manager). Seeing firsthand what overseas dealers and fleets truly need in vehicle reliability and spare-parts support, I made a deliberate decision to relocate to China and complete a second 4-year engineering degree—a B.Eng. in Mechanical Design, Manufacturing &amp; Automation at Liaoning Technical University—to master modern vehicle R&amp;D, mass production, and supply chains at the source.</p>
+      <span class="bio-banner-tag" data-i18n="bio_tag">Portfolio Career Overview • Field Engineering to Global New Energy Trade</span>
+      <h2 data-i18n="bio_title">Connecting Ground-Level Reliability with Chinese Manufacturing Execution</h2>
+      <p data-i18n="bio_desc">My career has been built steadily across two complementary worlds: hands-on field engineering in Bangladesh and new energy manufacturing and global trade in China. Starting in heavy maritime maintenance across 59 vessels at Meghna Group and commercial vehicle service diagnostics at Akij Motors, I learned firsthand what makes machinery dependable and what fleet operators genuinely need after delivery. Relocating to China to earn my B.Eng. in Mechanical Design, Manufacturing &amp; Automation at Liaoning Technical University and enter the new energy and international trade sector, I have dedicated myself to translating practical field insight into structured commercial execution—helping manufacturers align technical specifications, BOM optimization, compliance, and overseas buyer expectations across global markets.</p>
     </div>
 
     <div class="vision-banner reveal-up">
       <span class="vision-banner-tag" data-i18n="vis_tag">Long-Term Career Philosophy • 5–10 Year Partnership</span>
-      <h3 data-i18n="vis_title">Winning Global Market Battles Together as One Unified Team</h3>
-      <p data-i18n="vis_desc">I am looking to join an ambitious manufacturing company where I can stand shoulder-to-shoulder with a dedicated R&amp;D and commercial team to tackle tough global challenges and win international market share together. Rather than short-term moves, I am seeking a stable 5-to-10-year home where mutual trust and shared purpose allow my engineering, product development, and global sales efforts to compound, grow, and deliver lasting results for the company.</p>
+      <h3 data-i18n="vis_title">Growing Alongside One Dedicated Team Over the Long Term</h3>
+      <p data-i18n="vis_desc">I am seeking to join a forward-looking manufacturing enterprise where I can work closely alongside R&amp;D, production, and commercial colleagues to solve real market challenges and expand international market share steadily over time. Rather than short-term transitions, I value a stable 5-to-10-year commitment grounded in mutual respect and shared accountability, allowing my engineering background, product perspective, and cross-border relationships to contribute lasting value.</p>
     </div>
   </section>
 
-  <!-- 3 Core Pillars -->
+  <!-- 4 Core Capabilities Summary -->
   <section id="value" style="padding-top: 2rem;" class="reveal-up">
-    <h2 class="section-title" data-i18n="pillars_title">How I Help Manufacturers Grow</h2>
-    <p class="section-sub" data-i18n="pillars_sub">A rare combination of ground-level service diagnostics, Chinese factory R&amp;D fluency, and international B2B execution.</p>
-    <div class="grid-3">
+    <h2 class="section-title" data-i18n="pillars_title">Core Capabilities Summary</h2>
+    <p class="section-sub" data-i18n="pillars_sub">Four practical pillars bridging factory engineering teams with international distributors and fleet buyers.</p>
+    <div class="grid-4">
       <div class="card reveal-up">
-        <span class="card-tag" data-i18n="p1_tag">01 • Product &amp; CAD Design</span>
-        <h3 data-i18n="p1_title">Vehicle Styling, BOM &amp; R&amp;D Alignment</h3>
-        <p data-i18n="p1_desc">Translating overseas buyer preferences into practical 3D CAD concepts (SolidWorks/Inventor), optimizing Bill of Materials (BOM), and adapting EVs and caravans for local road and climate conditions.</p>
+        <span class="card-tag" data-i18n="p1_tag">01 • Factory-to-Market Translation</span>
+        <h3 data-i18n="p1_title">BOM Alignment &amp; Practical Specifications</h3>
+        <p data-i18n="p1_desc">Converting overseas dealer and end-user feedback into clear 3D CAD concepts (SolidWorks/Inventor), practical BOM adjustments, and targeted product upgrades for local road and duty-cycle conditions.</p>
       </div>
       <div class="card reveal-up">
-        <span class="card-tag" data-i18n="p2_tag">02 • Global Sales &amp; Exhibitions</span>
-        <h3 data-i18n="p2_title">European &amp; Emerging Market Expansion</h3>
-        <p data-i18n="p2_desc">Experienced representing Chinese factories at European exhibitions (Milan), hosting international buyer factory audits, negotiating distributor agreements, and managing EEC/export certification.</p>
+        <span class="card-tag" data-i18n="p2_tag">02 • End-to-End Export &amp; Compliance</span>
+        <h3 data-i18n="p2_title">Exhibitions, Audits &amp; Certification</h3>
+        <p data-i18n="p2_desc">Managing international exhibitions (Milan), hosting overseas buyer factory audits, coordinating export certification/compliance, and onboarding long-term regional distributors.</p>
       </div>
       <div class="card reveal-up">
-        <span class="card-tag" data-i18n="p3_tag">03 • CKD Assembly &amp; After-Sales</span>
-        <h3 data-i18n="p3_title">Cross-Border CKD/SKD &amp; Service Systems</h3>
-        <p data-i18n="p3_desc">Structuring turnkey CKD/SKD assembly lines, QC protocols, and dealer after-sales/warranty workflows with overseas manufacturing partners to scale volume while lowering tariffs.</p>
+        <span class="card-tag" data-i18n="p3_tag">03 • Field Reliability &amp; After-Sales Mindset</span>
+        <h3 data-i18n="p3_title">Serviceability &amp; CKD/SKD Readiness</h3>
+        <p data-i18n="p3_desc">Grounded in real maintenance of 59 marine vessels and commercial CNG/alternative-fuel fleets—ensuring vehicles and CKD/SKD assembly kits are engineered for straightforward servicing and spare-parts availability.</p>
+      </div>
+      <div class="card reveal-up">
+        <span class="card-tag" data-i18n="p4_tag">04 • Cross-Cultural Execution</span>
+        <h3 data-i18n="p4_title">5-Language Technical &amp; Commercial Fluency</h3>
+        <p data-i18n="p4_desc">Communicating directly without friction across Chinese factory engineers and international buyers in English, Chinese, Bangla, Hindi, and Urdu.</p>
       </div>
     </div>
   </section>
 
-  <!-- Track Record (Now including Field Service, After-Sales & Dockyard Engineering) -->
+  <!-- Verified Experience Timeline (100% Aligned with Official Certificates & Work Permits) -->
   <section style="padding-top: 0;" class="reveal-up">
-    <h2 class="section-title" data-i18n="exp_title">Industrial, Engineering &amp; Leadership Track Record</h2>
-    <p class="section-sub" data-i18n="exp_sub">End-to-end career progression from heavy marine &amp; automotive service management to Chinese EV R&amp;D and international trade leadership.</p>
+    <h2 class="section-title" data-i18n="exp_title">Verified Experience Timeline (2016 – 2026)</h2>
+    <p class="section-sub" data-i18n="exp_sub">Complete, chronologically aligned record matching official stamped employment certificates and China Work Permit documentation.</p>
 
     <div class="timeline-item reveal-up">
-      <h4 data-i18n="e1_role">Foreign Trade Director &amp; Overseas Project Lead</h4>
-      <div class="timeline-meta" data-i18n="e1_meta">Tianjin Xingchang Electric Vehicle (HANIU) • Tianjin, China</div>
-      <p data-i18n="e1_desc">Led international go-to-market branding, technical specification packages, and overseas distributor onboarding across the full Micro EV &amp; LSV lineup—including 2-wheelers, 3-wheelers, 3-wheeler cargo vans, 4-wheeler micro cars, and golf carts.</p>
+      <div class="timeline-header">
+        <h4 data-i18n="e1_role">Foreign Trade Manager (外贸经理)</h4>
+        <span class="timeline-period" data-i18n="e1_date">Jun 14, 2026 – Aug 12, 2026</span>
+      </div>
+      <div class="timeline-meta" data-i18n="e1_meta">Fengxian Shijixing New Energy Technology Co., Ltd. (丰县世纪星新能源科技有限公司) • Xuzhou, Jiangsu, China</div>
+      <span class="ability-pill" data-i18n="e1_ability">Core Ability: Independent Export Strategy &amp; New Market Execution</span>
+      <p data-i18n="e1_desc">Led international trade operations, import/export planning, overseas client relationships, and new market expansion for new energy vehicles and components.</p>
     </div>
 
     <div class="timeline-item reveal-up">
-      <h4 data-i18n="e2_role">International Trade Manager (Technical &amp; Product Strategy)</h4>
-      <div class="timeline-meta" data-i18n="e2_meta">Shandong Leimai New Energy Vehicle Industry • Shandong, China</div>
-      <p data-i18n="e2_desc">Represented the factory at the Milan International Exhibition, coordinated BOM reviews and vehicle adaptations between R&amp;D and overseas dealers, and managed end-to-end export orders.</p>
+      <div class="timeline-header">
+        <h4 data-i18n="e2_role">International Trade Manager (国际贸易经理)</h4>
+        <span class="timeline-period" data-i18n="e2_date">Apr 12, 2025 – Jun 5, 2026</span>
+      </div>
+      <div class="timeline-meta" data-i18n="e2_meta">Shandong Leimai New Energy Vehicle Industry Co., Ltd. (山东雷迈新能源车业有限公司) • Jining, Shandong, China</div>
+      <span class="ability-pill" data-i18n="e2_ability">Core Ability: Technical Product Strategy, R&amp;D-to-Buyer Alignment &amp; Global Sales</span>
+      <p data-i18n="e2_desc">Bridged overseas buyer requirements with internal R&amp;D, procurement, and production teams across the Micro EV &amp; LSV lineup (2/3/4-wheelers, 3-wheeler cargo vans, and golf carts). Managed market and competitor analysis, BOM reviews, component selection for cost-performance balance, export certification/compliance, international exhibitions (Milan), factory audits, and after-sales client training.</p>
     </div>
 
     <div class="timeline-item reveal-up">
-      <h4 data-i18n="e3_role">EV Compressor R&amp;D &amp; Manufacturing Engineering</h4>
-      <div class="timeline-meta" data-i18n="e3_meta">Chinese New Energy &amp; Automotive Sector • China</div>
-      <p data-i18n="e3_desc">Hands-on experience in EV thermal compressor R&amp;D, LFP battery pack integration, CAD/CAE modeling, and Chinese factory production quality systems.</p>
+      <div class="timeline-header">
+        <h4 data-i18n="e3_role">Foreign Trade Manager (外贸经理)</h4>
+        <span class="timeline-period" data-i18n="e3_date">Mar 20, 2024 – Mar 20, 2025</span>
+      </div>
+      <div class="timeline-meta" data-i18n="e3_meta">Anhui Lingyuntong International Trade Co., Ltd. (安徽省灵韵通国际贸易有限公司) • Suzhou, Anhui, China</div>
+      <span class="ability-pill" data-i18n="e3_ability">Core Ability: Cross-Border B2B Account Management &amp; Channel Growth</span>
+      <p data-i18n="e3_desc">Managed end-to-end international trade workflows, maintained long-term overseas client accounts, and executed import/export strategies to expand international distribution channels.</p>
     </div>
 
     <div class="timeline-item reveal-up">
-      <h4 data-i18n="e4_role">After-Sales Service Manager &amp; Automobile Service Engineer</h4>
-      <div class="timeline-meta" data-i18n="e4_meta">AKIJ Motors (AKIJ Group) • Bangladesh (Prior to China Relocation &amp; Ongoing EV CKD Collaboration)</div>
-      <p data-i18n="e4_desc">Directed nationwide commercial vehicle diagnostics, fleet maintenance, warranty claims, and spare-parts logistics at AKIJ Motors, one of Bangladesh's leading automotive and EV manufacturers—building the field reliability foundation later applied to cross-border EV CKD assembly partnerships.</p>
+      <div class="timeline-header">
+        <h4 data-i18n="e4_role">Technical &amp; Operations Role — New Energy Sector (China Work Permit)</h4>
+        <span class="timeline-period" data-i18n="e4_date">Dec 2022 – Feb 2024</span>
+      </div>
+      <div class="timeline-meta" data-i18n="e4_meta">Hunan Beite New Energy Technology Co., Ltd. (湖南贝特新能源科技有限公司) • Yueyang, Hunan, China</div>
+      <span class="ability-pill" data-i18n="e4_ability">Core Ability: Chinese New Energy Manufacturing &amp; Technical Fluency</span>
+      <p data-i18n="e4_desc">Worked formally within China's new energy manufacturing sector following completion of my B.Eng. in Mechanical Engineering, strengthening hands-on familiarity with factory workflows, quality standards, and clean-energy hardware.</p>
     </div>
 
     <div class="timeline-item reveal-up">
-      <h4 data-i18n="e5_role">Marine Dockyard Engineer</h4>
-      <div class="timeline-meta" data-i18n="e5_meta">Meghna Group of Industries (MGI) • Bangladesh</div>
-      <p data-i18n="e5_desc">Executed heavy mechanical maintenance, marine vessel propulsion overhauls, and industrial shipyard engineering within Meghna Group, one of South Asia's largest industrial conglomerates.</p>
+      <div class="timeline-header">
+        <h4 data-i18n="e5_role">Executive Service Engineer (AKIJ CNG Service Manager)</h4>
+        <span class="timeline-period" data-i18n="e5_date">Aug 1, 2017 – Mar 2019</span>
+      </div>
+      <div class="timeline-meta" data-i18n="e5_meta">Akij Motors (AKIJ Group) • Dhaka, Bangladesh</div>
+      <span class="ability-pill" data-i18n="e5_ability">Core Ability: After-Sales Diagnostics, Alternative-Fuel Systems &amp; Spare Parts Supply</span>
+      <p data-i18n="e5_desc">Led technical support, PLC-controlled equipment operations, gas engine diagnostics, and CNG/alternative-fuel conversion and service monitoring. Managed spare-parts imports, local vendor coordination, and collaboration with overseas component suppliers to improve commercial fleet reliability.</p>
+    </div>
+
+    <div class="timeline-item reveal-up">
+      <div class="timeline-header">
+        <h4 data-i18n="e6_role">Junior Marine Engineer</h4>
+        <span class="timeline-period" data-i18n="e6_date">Aug 12, 2016 – Jul 30, 2017</span>
+      </div>
+      <div class="timeline-meta" data-i18n="e6_meta">Meghna Shipbuilders &amp; Dockyard Ltd. (Meghna Group of Industries) • Narayanganj, Bangladesh</div>
+      <span class="ability-pill" data-i18n="e6_ability">Core Ability: Heavy Mechanical Reliability, Fleet Maintenance &amp; Safety Compliance</span>
+      <p data-i18n="e6_desc">Supervised dockyard maintenance and operational monitoring across 59 vessels—covering main propulsion engines, generators, auxiliary systems, and tanker cargo pumps, alongside emergency parts logistics and industrial safety compliance.</p>
     </div>
   </section>
 
@@ -1054,7 +1126,7 @@
       </div>
     </div>
 
-    <!-- 5 Official Certificate Thumbnails -->
+    <!-- 6 Official Certificate Thumbnails -->
     <div class="cert-strip">
       <div class="cert-card reveal-up" onclick="openLightbox('2.jpg')">
         <div class="cert-thumb">
@@ -1118,7 +1190,7 @@
     </div>
 
     <div class="print-note" data-i18n="print_note">
-      <strong>Verified Documents &amp; Field Gallery:</strong> All 6 official degree/diploma certificates (including Chinese notarized translation) and international exhibition/factory photos are available to inspect and download on the live web portfolio, or can be sent as a complete ZIP package directly via WeChat (<strong>nmjewel</strong>) or Email upon request.
+      <strong>Verified Documents &amp; Employment Records:</strong> All 6 academic certificates (including Chinese notarized translation) and stamped employment letters (Meghna Group, Akij Motors, Hunan Beite, Anhui Lingyuntong, Shandong Leimai, and Fengxian Shijixing) are available for verification upon request via WeChat (<strong>nmjewel</strong>) or Email.
     </div>
   </section>
 
@@ -1135,7 +1207,7 @@
         <div class="photo-caption">
           <span class="photo-tag" data-i18n="g1_tag">Europe • International Exhibition</span>
           <h4 data-i18n="g1_title">Milan International Exhibition (Italy)</h4>
-          <p data-i18n="g1_desc">Presenting EV models to European dealers, leading technical spec reviews, and negotiating B2B distribution in Milan.</p>
+          <p data-i18n="g1_desc">Presenting Micro EV &amp; LSV models to European dealers, leading technical spec reviews, and negotiating B2B distribution in Milan.</p>
         </div>
       </div>
 
@@ -1146,7 +1218,7 @@
         <div class="photo-caption">
           <span class="photo-tag" data-i18n="g7_tag">China • Executive &amp; Gov Delegation</span>
           <h4 data-i18n="g7_title">Foreign Buyer &amp; Chinese Government Leadership Summit</h4>
-          <p data-i18n="g7_desc">Coordinating strategic cross-border trade dialogue between international buyers, Chinese factory executives, and government leaders.</p>
+          <p data-i18n="g7_desc">Coordinating constructive cross-border trade dialogue between international buyers, Chinese factory executives, and government leaders.</p>
         </div>
       </div>
 
@@ -1168,7 +1240,7 @@
         <div class="photo-caption">
           <span class="photo-tag" data-i18n="g4_tag">South Asia • CKD Assembly &amp; Market</span>
           <h4 data-i18n="g4_title">Bangladesh Industrial &amp; EV Assembly Research</h4>
-          <p data-i18n="g4_desc">Structuring local CKD assembly operations, dealer distribution, and after-sales service hubs in Bangladesh across Micro EVs &amp; LSVs (2-wheelers, 3-wheelers, 3-wheeler cargo vans, 4-wheeler micro cars, and golf carts).</p>
+          <p data-i18n="g4_desc">Structuring local CKD assembly operations, dealer distribution, and after-sales service hubs in Bangladesh across Micro EVs &amp; LSVs (2/3/4-wheelers, 3-wheeler cargo vans, and golf carts).</p>
         </div>
       </div>
 
@@ -1231,8 +1303,8 @@
   <!-- Contact -->
   <section id="contact" style="padding-top: 0;" class="reveal-up">
     <div class="contact-box">
-      <h2 data-i18n="cta_title">Ready to Lead Your Product &amp; International Growth</h2>
-      <p data-i18n="cta_desc">Available for Product Manager, Technical Export Lead, and Overseas Business Director roles in China. Reach out directly via WeChat, WhatsApp, or Email.</p>
+      <h2 data-i18n="cta_title">Let's Discuss How I Can Support Your Team's Global Growth</h2>
+      <p data-i18n="cta_desc">Open to long-term Product Manager, Technical Export Lead, and Overseas Business Development roles in China and international markets. Please feel free to connect via WeChat, WhatsApp, or Email.</p>
       <div class="contact-grid">
         <div class="contact-pill"><strong>WeChat / 微信:</strong> nmjewel</div>
         <div class="contact-pill"><strong>WhatsApp / Phone:</strong> <a href="tel:+8618841800421">+86 188 4180 0421</a></div>
@@ -1256,7 +1328,7 @@
         btn_pdf: "Save Compact PDF",
         badge: "Product Manager • Mechanical Engineer • Global Trade Lead",
         hero_title: "Bridging Chinese Factory R&D, CAD Design & Global Markets",
-        hero_desc: "Dual-degree Mechanical & Marine Engineer with 7+ years in China across Micro EVs & LSVs (2/3/4-wheelers, 3-wheeler cargo vans, golf carts), caravans, LFP batteries, and B2B expansion in Europe, South Asia, and Southeast Asia.",
+        hero_desc: "Dual-degree Mechanical & Marine Engineer with 10 years of combined field engineering in Bangladesh and new energy manufacturing & global trade leadership in China across Micro EVs & LSVs (2/3/4-wheelers, 3-wheeler cargo vans, golf carts), caravans, and LFP battery systems.",
         btn_hire: "Discuss a Role or Project",
         btn_explore: "View Credentials & Track Record",
         meta_marital: "Status: Married (Stable & Family-Oriented)",
@@ -1265,41 +1337,59 @@
         stat1: "B.Eng. Mechanical (China) & Marine Diploma",
         stat2: "Practice Module GPA & University Scholarship",
         stat3: "English, Chinese, Bangla, Hindi, Urdu",
-        stat4: "SolidWorks, Inventor, ANSYS & CKD Setups",
-        bio_tag: "Engineering Journey • From Field Service to Chinese Manufacturing R&D",
-        bio_title: "Why I Built My Engineering Career in China",
-        bio_desc: "My technical foundation began with a 4-year Marine Engineering Diploma in Bangladesh (CGPA 3.40/4.00), followed by hands-on corporate engineering roles at Meghna Group of Industries (Marine Dockyard Engineer) and AKIJ Motors (Automobile Service Engineer & After-Sales Service Manager). Seeing firsthand what overseas dealers and fleets truly need in vehicle reliability and spare-parts support, I made a deliberate decision to relocate to China and complete a second 4-year engineering degree—a B.Eng. in Mechanical Design, Manufacturing & Automation at Liaoning Technical University—to master modern vehicle R&D, mass production, and supply chains at the source.",
+        stat4: "2016–2026 Verified Field, R&D & Export Track",
+        bio_tag: "Portfolio Career Overview • Field Engineering to Global New Energy Trade",
+        bio_title: "Connecting Ground-Level Reliability with Chinese Manufacturing Execution",
+        bio_desc: "My career has been built steadily across two complementary worlds: hands-on field engineering in Bangladesh and new energy manufacturing and global trade in China. Starting in heavy maritime maintenance across 59 vessels at Meghna Group and commercial vehicle service diagnostics at Akij Motors, I learned firsthand what makes machinery dependable and what fleet operators genuinely need after delivery. Relocating to China to earn my B.Eng. in Mechanical Design, Manufacturing & Automation at Liaoning Technical University and enter the new energy and international trade sector, I have dedicated myself to translating practical field insight into structured commercial execution—helping manufacturers align technical specifications, BOM optimization, compliance, and overseas buyer expectations across global markets.",
         vis_tag: "Long-Term Career Philosophy • 5–10 Year Partnership",
-        vis_title: "Winning Global Market Battles Together as One Unified Team",
-        vis_desc: "I am looking to join an ambitious manufacturing company where I can stand shoulder-to-shoulder with a dedicated R&D and commercial team to tackle tough global challenges and win international market share together. Rather than short-term moves, I am seeking a stable 5-to-10-year home where mutual trust and shared purpose allow my engineering, product development, and global sales efforts to compound, grow, and deliver lasting results for the company.",
-        pillars_title: "How I Help Manufacturers Grow",
-        pillars_sub: "A rare combination of ground-level service diagnostics, Chinese factory R&D fluency, and international B2B execution.",
-        p1_tag: "01 • Product & CAD Design",
-        p1_title: "Vehicle Styling, BOM & R&D Alignment",
-        p1_desc: "Translating overseas buyer preferences into practical 3D CAD concepts (SolidWorks/Inventor), optimizing Bill of Materials (BOM), and adapting EVs and caravans for local road and climate conditions.",
-        p2_tag: "02 • Global Sales & Exhibitions",
-        p2_title: "European & Emerging Market Expansion",
-        p2_desc: "Experienced representing Chinese factories at European exhibitions (Milan), hosting international buyer factory audits, negotiating distributor agreements, and managing EEC/export certification.",
-        p3_tag: "03 • CKD Assembly & After-Sales",
-        p3_title: "Cross-Border CKD/SKD & Service Systems",
-        p3_desc: "Structuring turnkey CKD/SKD assembly lines, QC protocols, and dealer after-sales/warranty workflows with overseas manufacturing partners to scale volume while lowering tariffs.",
-        exp_title: "Industrial, Engineering & Leadership Track Record",
-        exp_sub: "End-to-end career progression from heavy marine & automotive service management to Chinese EV R&D and international trade leadership.",
-        e1_role: "Foreign Trade Director & Overseas Project Lead",
-        e1_meta: "Tianjin Xingchang Electric Vehicle (HANIU) • Tianjin, China",
-        e1_desc: "Led international go-to-market branding, technical specification packages, and overseas distributor onboarding across the full Micro EV & LSV lineup—including 2-wheelers, 3-wheelers, 3-wheeler cargo vans, 4-wheeler micro cars, and golf carts.",
-        e2_role: "International Trade Manager (Technical & Product Strategy)",
-        e2_meta: "Shandong Leimai New Energy Vehicle Industry • Shandong, China",
-        e2_desc: "Represented the factory at the Milan International Exhibition, coordinated BOM reviews and vehicle adaptations between R&D and overseas dealers, and managed end-to-end export orders.",
-        e3_role: "EV Compressor R&D & Manufacturing Engineering",
-        e3_meta: "Chinese New Energy & Automotive Sector • China",
-        e3_desc: "Hands-on experience in EV thermal compressor R&D, LFP battery pack integration, CAD/CAE modeling, and Chinese factory production quality systems.",
-        e4_role: "After-Sales Service Manager & Automobile Service Engineer",
-        e4_meta: "AKIJ Motors (AKIJ Group) • Bangladesh (Prior to China Relocation & Ongoing EV CKD Collaboration)",
-        e4_desc: "Directed nationwide commercial vehicle diagnostics, fleet maintenance, warranty claims, and spare-parts logistics at AKIJ Motors, one of Bangladesh's leading automotive and EV manufacturers—building the field reliability foundation later applied to cross-border EV CKD assembly partnerships.",
-        e5_role: "Marine Dockyard Engineer",
-        e5_meta: "Meghna Group of Industries (MGI) • Bangladesh",
-        e5_desc: "Executed heavy mechanical maintenance, marine vessel propulsion overhauls, and industrial shipyard engineering within Meghna Group, one of South Asia's largest industrial conglomerates.",
+        vis_title: "Growing Alongside One Dedicated Team Over the Long Term",
+        vis_desc: "I am seeking to join a forward-looking manufacturing enterprise where I can work closely alongside R&D, production, and commercial colleagues to solve real market challenges and expand international market share steadily over time. Rather than short-term transitions, I value a stable 5-to-10-year commitment grounded in mutual respect and shared accountability, allowing my engineering background, product perspective, and cross-border relationships to contribute lasting value.",
+        pillars_title: "Core Capabilities Summary",
+        pillars_sub: "Four practical pillars bridging factory engineering teams with international distributors and fleet buyers.",
+        p1_tag: "01 • Factory-to-Market Translation",
+        p1_title: "BOM Alignment & Practical Specifications",
+        p1_desc: "Converting overseas dealer and end-user feedback into clear 3D CAD concepts (SolidWorks/Inventor), practical BOM adjustments, and targeted product upgrades for local road and duty-cycle conditions.",
+        p2_tag: "02 • End-to-End Export & Compliance",
+        p2_title: "Exhibitions, Audits & Certification",
+        p2_desc: "Managing international exhibitions (Milan), hosting overseas buyer factory audits, coordinating export certification/compliance, and onboarding long-term regional distributors.",
+        p3_tag: "03 • Field Reliability & After-Sales Mindset",
+        p3_title: "Serviceability & CKD/SKD Readiness",
+        p3_desc: "Grounded in real maintenance of 59 marine vessels and commercial CNG/alternative-fuel fleets—ensuring vehicles and CKD/SKD assembly kits are engineered for straightforward servicing and spare-parts availability.",
+        p4_tag: "04 • Cross-Cultural Execution",
+        p4_title: "5-Language Technical & Commercial Fluency",
+        p4_desc: "Communicating directly without friction across Chinese factory engineers and international buyers in English, Chinese, Bangla, Hindi, and Urdu.",
+        exp_title: "Verified Experience Timeline (2016 – 2026)",
+        exp_sub: "Complete, chronologically aligned record matching official stamped employment certificates and China Work Permit documentation.",
+        e1_role: "Foreign Trade Manager (外贸经理)",
+        e1_date: "Jun 14, 2026 – Aug 12, 2026",
+        e1_meta: "Fengxian Shijixing New Energy Technology Co., Ltd. (丰县世纪星新能源科技有限公司) • Xuzhou, Jiangsu, China",
+        e1_ability: "Core Ability: Independent Export Strategy & New Market Execution",
+        e1_desc: "Led international trade operations, import/export planning, overseas client relationships, and new market expansion for new energy vehicles and components.",
+        e2_role: "International Trade Manager (国际贸易经理)",
+        e2_date: "Apr 12, 2025 – Jun 5, 2026",
+        e2_meta: "Shandong Leimai New Energy Vehicle Industry Co., Ltd. (山东雷迈新能源车业有限公司) • Jining, Shandong, China",
+        e2_ability: "Core Ability: Technical Product Strategy, R&D-to-Buyer Alignment & Global Sales",
+        e2_desc: "Bridged overseas buyer requirements with internal R&D, procurement, and production teams across the Micro EV & LSV lineup (2/3/4-wheelers, 3-wheeler cargo vans, and golf carts). Managed market and competitor analysis, BOM reviews, component selection for cost-performance balance, export certification/compliance, international exhibitions (Milan), factory audits, and after-sales client training.",
+        e3_role: "Foreign Trade Manager (外贸经理)",
+        e3_date: "Mar 20, 2024 – Mar 20, 2025",
+        e3_meta: "Anhui Lingyuntong International Trade Co., Ltd. (安徽省灵韵通国际贸易有限公司) • Suzhou, Anhui, China",
+        e3_ability: "Core Ability: Cross-Border B2B Account Management & Channel Growth",
+        e3_desc: "Managed end-to-end international trade workflows, maintained long-term overseas client accounts, and executed import/export strategies to expand international distribution channels.",
+        e4_role: "Technical & Operations Role — New Energy Sector (China Work Permit)",
+        e4_date: "Dec 2022 – Feb 2024",
+        e4_meta: "Hunan Beite New Energy Technology Co., Ltd. (湖南贝特新能源科技有限公司) • Yueyang, Hunan, China",
+        e4_ability: "Core Ability: Chinese New Energy Manufacturing & Technical Fluency",
+        e4_desc: "Worked formally within China's new energy manufacturing sector following completion of my B.Eng. in Mechanical Engineering, strengthening hands-on familiarity with factory workflows, quality standards, and clean-energy hardware.",
+        e5_role: "Executive Service Engineer (AKIJ CNG Service Manager)",
+        e5_date: "Aug 1, 2017 – Mar 2019",
+        e5_meta: "Akij Motors (AKIJ Group) • Dhaka, Bangladesh",
+        e5_ability: "Core Ability: After-Sales Diagnostics, Alternative-Fuel Systems & Spare Parts Supply",
+        e5_desc: "Led technical support, PLC-controlled equipment operations, gas engine diagnostics, and CNG/alternative-fuel conversion and service monitoring. Managed spare-parts imports, local vendor coordination, and collaboration with overseas component suppliers to improve commercial fleet reliability.",
+        e6_role: "Junior Marine Engineer",
+        e6_date: "Aug 12, 2016 – Jul 30, 2017",
+        e6_meta: "Meghna Shipbuilders & Dockyard Ltd. (Meghna Group of Industries) • Narayanganj, Bangladesh",
+        e6_ability: "Core Ability: Heavy Mechanical Reliability, Fleet Maintenance & Safety Compliance",
+        e6_desc: "Supervised dockyard maintenance and operational monitoring across 59 vessels—covering main propulsion engines, generators, auxiliary systems, and tanker cargo pumps, alongside emergency parts logistics and industrial safety compliance.",
         acad_title: "Academic Results, Scholarships & Verified Credentials",
         acad_sub: "Eight years of formal engineering education across China and Bangladesh—click any credential below to inspect the full-size official document.",
         ac1_tag: "2019 – 2023 • Liaoning Technical University (China)",
@@ -1321,26 +1411,23 @@
         c4_sub: "Practice GPA 4.26/4.5 • 154.5 Credits",
         c5_title: "Marine Engineering Diploma",
         c5_sub: "Bangladesh Technical Education Board (3.40/4.00)",
-        c6_title: "Traduzione Notarile Cinese (公证书)",
-        c6_sub: "Traduzione Ufficiale Autenticata del Diploma",
-        print_note: "Documenti Verificati e Galleria: Tutti i 6 certificati ufficiali (inclusa la traduzione notarile cinese) e le foto delle fiere internazionali sono consultabili sul portfolio web o inviabili su richiesta via WeChat (nmjewel) o Email.",
         c6_title: "Chinese Notarized Translation (公证书)",
         c6_sub: "Official Notarized Translation of BD Diploma",
-        print_note: "Verified Documents & Field Gallery: All 6 official degree/diploma certificates (including Chinese notarized translation) and international exhibition/factory photos are available to inspect and download on the live web portfolio, or can be sent as a complete ZIP package directly via WeChat (nmjewel) or Email upon request.",
+        print_note: "Verified Documents & Employment Records: All 6 academic certificates (including Chinese notarized translation) and stamped employment letters (Meghna Group, Akij Motors, Hunan Beite, Anhui Lingyuntong, Shandong Leimai, and Fengxian Shijixing) are available for verification upon request via WeChat (nmjewel) or Email.",
         gal_title: "Field Track Record & Global Moments",
         gal_sub: "On-site execution across international exhibitions, overseas market research, and client partnerships.",
         g1_tag: "Europe • International Exhibition",
         g1_title: "Milan International Exhibition (Italy)",
-        g1_desc: "Presenting EV models to European dealers, leading technical spec reviews, and negotiating B2B distribution in Milan.",
+        g1_desc: "Presenting Micro EV & LSV models to European dealers, leading technical spec reviews, and negotiating B2B distribution in Milan.",
         g7_tag: "China • Executive & Gov Delegation",
         g7_title: "Foreign Buyer & Chinese Government Leadership Summit",
-        g7_desc: "Coordinating strategic cross-border trade dialogue between international buyers, Chinese factory executives, and government leaders.",
+        g7_desc: "Coordinating constructive cross-border trade dialogue between international buyers, Chinese factory executives, and government leaders.",
         g6_tag: "China Factory • Global Partnerships",
         g6_title: "Overseas Client Factory Visits & Product Showcase",
         g6_desc: "Hosting international buyers in China, conducting production line audits, technical consultations, and CKD assembly negotiations.",
         g4_tag: "South Asia • CKD Assembly & Market",
         g4_title: "Bangladesh Industrial & EV Assembly Research",
-        g4_desc: "Structuring local CKD assembly operations, dealer distribution, and after-sales service hubs in Bangladesh across Micro EVs & LSVs (2-wheelers, 3-wheelers, 3-wheeler cargo vans, 4-wheeler micro cars, and golf carts).",
+        g4_desc: "Structuring local CKD assembly operations, dealer distribution, and after-sales service hubs in Bangladesh across Micro EVs & LSVs (2/3/4-wheelers, 3-wheeler cargo vans, and golf carts).",
         g3_tag: "Southeast Asia • Market Research",
         g3_title: "Cambodia Market & Fleet Research Tour",
         g3_desc: "Evaluating local road conditions, commercial EV fleets, dealer networks, and battery/charging requirements on the ground.",
@@ -1358,14 +1445,14 @@
         r2_tag: "Engineering Faculty Reference • China",
         r2_name: "Wei Xiaohua (魏晓华)",
         r2_role: "Lecturer, School of Mechanical Engineering — Liaoning Technical University",
-        cta_title: "Ready to Lead Your Product & International Growth",
-        cta_desc: "Available for Product Manager, Technical Export Lead, and Overseas Business Director roles in China. Reach out directly via WeChat, WhatsApp, or Email."
+        cta_title: "Let's Discuss How I Can Support Your Team's Global Growth",
+        cta_desc: "Open to long-term Product Manager, Technical Export Lead, and Overseas Business Development roles in China and international markets. Please feel free to connect via WeChat, WhatsApp, or Email."
       },
       zh: {
         btn_pdf: "导出精简PDF简历",
         badge: "产品经理 • 机械工程师 • 国际业务负责人",
         hero_title: "连接中国工厂研发、CAD设计与全球海外市场",
-        hero_desc: "中孟双工科背景（中国机械工程学士+轮机工程文凭），拥有7年以上微型电动车及低速电动车（LSV，涵盖两轮、三轮、三轮厢式货车、四轮微型车及高尔夫球车）、房车、磷酸铁锂电池研发及欧洲、南亚、东南亚国际B2B市场拓展经验。",
+        hero_desc: "中孟双工科背景（中国机械工程学士+轮机工程文凭），拥有2016–2026年孟加拉国一线工程管理及中国新能源制造与外贸全流程经验，深耕微型电动车及低速电动车（LSV，涵盖两轮、三轮、三轮厢式货车、四轮微型车及高尔夫球车）、房车及磷酸铁锂电池系统。",
         btn_hire: "洽谈合作或岗位机会",
         btn_explore: "查看学历证书与履历",
         meta_marital: "婚姻状况：已婚（稳定踏实、注重长期发展）",
@@ -1374,41 +1461,59 @@
         stat1: "中国机械设计制造本科 + 轮机工程文凭",
         stat2: "实践课程GPA 4.26/4.5 • 获校级学业奖学金",
         stat3: "精通英语、中文、孟加拉语等5国语言",
-        stat4: "SolidWorks、Inventor、ANSYS 及海外CKD落地",
-        bio_tag: "职业发展路径 • 从一线售后服务到中国制造研发源头",
-        bio_title: "我为何选择赴中国深造并扎根制造业",
-        bio_desc: "我的工程基础始于孟加拉国四年制轮机工程文凭（CGPA 3.40/4.00），随后进入南亚知名大型工业集团——梅克纳工业集团（Meghna Group）担任船厂轮机工程师，并在孟加拉国头部车企阿基吉汽车（AKIJ Motors）历任汽车维修工程师及售后服务经理。在一线管理车队维保、质保索赔和零配件供应链的过程中，我深刻体会到海外经销商对整车可靠性的核心痛点，因此毅然赴华攻读第二个四年制工科学位——辽宁工程技术大学机械设计制造及其自动化工学学士，从源头掌握现代整车研发与批量制造体系。",
-        vis_tag: "长期职业理念 • 5–10年深度事业合作",
-        vis_title: "与团队并肩作战，共同赢取全球市场竞争",
-        vis_desc: "我期待加入一家有抱负的制造企业，与志同道合的研发及业务团队并肩作战，共同攻克全球市场的技术与商业难题，在国际竞争中赢得胜利。我不追求短期跳槽，而是希望建立5至10年的长期稳定合作，在彼此信任的平台上深耕细作，让我在产品研发、工程优化和海外市场拓展上的每一份努力持续沉淀、成长，为企业创造长期价值。",
-        pillars_title: "我能为中国制造企业创造的价值",
-        pillars_sub: "兼具一线售后故障诊断经验、中国工厂研发沟通能力与海外渠道商业谈判执行力的复合型人才。",
-        p1_tag: "01 • 产品规划与CAD设计",
-        p1_title: "车型外观造型、BOM优化与研发对接",
-        p1_desc: "将海外客户需求转化为可落地的3D CAD概念设计（SolidWorks/Inventor），协助优化物料清单（BOM）成本，并针对目标市场路况和气候进行车型适应性改进。",
-        p2_tag: "02 • 全球销售与国际展会",
-        p2_title: "欧洲及新兴海外市场渠道拓展",
-        p2_desc: "曾代表中国工厂参加意大利米兰国际展会，接待海外客户验厂，主导经销商协议谈判，并协助协调EEC等海外产品认证与出口合规。",
-        p3_tag: "03 • 海外CKD组装与售后体系",
-        p3_title: "跨境CKD/SKD散件组装与售后服务落地",
-        p3_desc: "擅长搭建中国整车厂与海外大型组装工厂之间的CKD/SKD散件组装、质检及经销商售后/配件支持体系，规避高关税并提升海外复购率。",
-        exp_title: "行业履历与工程管理经验",
-        exp_sub: "从船舶与汽车售后服务管理，到中国新能源整车研发及外贸总监的完整成长路径。",
-        e1_role: "外贸总监及海外项目负责人",
-        e1_meta: "天津星畅电动车有限公司（HANIU）• 中国天津",
-        e1_desc: "负责全系列微型电动车及低速电动车（LSV，包括两轮车、三轮车、三轮厢式货车、四轮微型车及高尔夫球车）的海外品牌推广、英文技术规格书编制及国际经销商渠道开发。",
-        e2_role: "国际贸易经理（技术与产品战略方向）",
-        e2_meta: "山东雷迈新能源车业有限公司 • 中国山东",
-        e2_desc: "代表公司参加米兰国际展会，连接海外经销商与内部研发采购团队，主导BOM评审、车型配置改进及外贸订单全流程执行。",
-        e3_role: "新能源汽车压缩机研发与制造工程",
-        e3_meta: "中国新能源与汽车制造行业 • 中国",
-        e3_desc: "参与电动汽车热管理系统压缩机研发测试，熟悉磷酸铁锂电池包集成、CAD/CAE工程建模及中国工厂质量管理体系。",
-        e4_role: "售后服务经理 & 汽车维修工程师",
-        e4_meta: "AKIJ Motors（孟加拉国阿基吉集团旗下核心车企）• 孟加拉国（赴华前及后续EV CKD合作）",
-        e4_desc: "在孟加拉国领先汽车与电动车制造商 AKIJ Motors 全面负责全国商用车售后技术诊断、大客户车队维保、质保理赔及零配件供应链管理；这段一线经验为后续推动中孟跨境电动车CKD散件组装合作奠定了坚实基础。",
-        e5_role: "船厂轮机工程师",
-        e5_meta: "Meghna Group of Industries（孟加拉国梅克纳工业集团）• 孟加拉国",
-        e5_desc: "在南亚大型综合工业集团 Meghna Group 旗下船厂，负责船舶推进动力系统大修、重型机械维保及船厂轮机工程管理。",
+        stat4: "2016–2026 完整可核验工程与外贸履历",
+        bio_tag: "职业发展综述 • 从一线工程维护到全球新能源贸易",
+        bio_title: "将一线设备可靠性经验转化为中国制造的海外竞争力",
+        bio_desc: "我的职业生涯稳步成长于两个高度互补的领域：孟加拉国的一线工业与车辆工程维护，以及中国的新能源制造与国际贸易。早年在梅克纳工业集团（Meghna Group）负责59艘船舶的船厂轮机维护，随后在阿基吉汽车（Akij Motors）担任执行服务工程师及CNG售后经理，使我深刻理解机械设备可靠性的本质以及海外车队在交付后的真实需求。赴华攻读辽宁工程技术大学机械设计制造及其自动化工学学士并投身新能源与国际贸易行业后，我致力于将一线工程认知转化为严谨的商业执行力——协助制造企业精准对接技术规格、BOM优化、出口合规与全球买家的实际期待。",
+        vis_tag: "长期职业理念 • 5–10年稳健同行",
+        vis_title: "融入优秀团队，以长期主义共拓全球市场",
+        vis_desc: "我期望加入一家注重技术积累与长远发展的制造企业，与研发、生产及商务同事并肩协作，脚踏实地解决海外市场中的实际课题，稳步提升国际市场份额。相比短期变动，我更看重5至10年的长期稳定发展，在彼此尊重、目标一致的平台上持续沉淀，让我的工科背景、产品视角与跨文化商业沟通能力为公司创造持久价值。",
+        pillars_title: "核心能力概览",
+        pillars_sub: "连接中国工厂研发生产团队与海外经销商、车队买家的四大实战能力支柱。",
+        p1_tag: "01 • 工厂与市场需求转化",
+        p1_title: "BOM评审与实用型产品规格定义",
+        p1_desc: "将海外经销商和终端用户的反馈转化为清晰的3D CAD设计方案（SolidWorks/Inventor）、务实的BOM物料优化以及贴合当地路况与载重需求的车型改进。",
+        p2_tag: "02 • 全流程出口与合规认证",
+        p2_title: "国际展会、客户验厂与产品认证",
+        p2_desc: "主导意大利米兰等国际展会参展、海外客户验厂接待、出口认证与合规协调，以及区域长期经销商的筛选与落地。",
+        p3_tag: "03 • 一线可靠性与售后思维",
+        p3_title: "易维护性设计与CKD/SKD散件体系",
+        p3_desc: "依托59艘船舶及商用CNG/替代燃料车队的真实维保经验，确保整车与CKD/SKD组装套件在设计阶段即兼顾售后便利性与零配件供应保障。",
+        p4_tag: "04 • 跨文化高效沟通执行",
+        p4_title: "五国语言技术与商务无障碍对接",
+        p4_desc: "精通英语、中文、孟加拉语、印地语及乌尔都语，能够在中国工厂工程师与海外客户之间实现精准、顺畅的技术与商务沟通。",
+        exp_title: "核验工作履历时间线（2016 – 2026）",
+        exp_sub: "与官方盖章在职/离职证明及中国外国人工作许可证记录100%严格一致的完整职业履历。",
+        e1_role: "外贸经理（Foreign Trade Manager）",
+        e1_date: "2026年6月14日 – 2026年8月12日",
+        e1_meta: "丰县世纪星新能源科技有限公司 • 中国江苏徐州",
+        e1_ability: "核心能力：独立外贸运营与新市场开拓执行",
+        e1_desc: "全面负责新能源整车及零部件的国际贸易运营、进出口业务规划、海外客户关系维护及新市场渠道拓展。",
+        e2_role: "国际贸易经理（International Trade Manager）",
+        e2_date: "2025年4月12日 – 2026年6月5日",
+        e2_meta: "山东雷迈新能源车业有限公司 • 中国山东济宁",
+        e2_ability: "核心能力：技术型产品策略、研发与买家需求对齐及全球销售",
+        e2_desc: "在微型电动车及低速电动车（LSV，涵盖两轮、三轮、三轮厢式货车、四轮微型车及高尔夫球车）领域，连接海外买家需求与内部研发、采购及生产团队。负责市场与竞品分析、BOM评审、高性价比零部件选型、出口认证与合规、米兰国际展会参展、海外客户验厂及售后技术培训。",
+        e3_role: "外贸经理（Foreign Trade Manager）",
+        e3_date: "2024年3月20日 – 2025年3月20日",
+        e3_meta: "安徽省灵韵通国际贸易有限公司 • 中国安徽宿州",
+        e3_ability: "核心能力：跨境B2B大客户管理与海外渠道增长",
+        e3_desc: "负责端到端国际贸易流程管理、长期海外客户关系维护及进出口策略执行，稳步拓展国际分销渠道。",
+        e4_role: "新能源行业技术与运营岗位（持中国工作许可证）",
+        e4_date: "2022年12月 – 2024年2月",
+        e4_ability: "核心能力：中国新能源制造体系与工程技术实操",
+        e4_meta: "湖南贝特新能源科技有限公司 • 中国湖南岳阳",
+        e4_desc: "完成机械设计制造及其自动化本科学业后，正式任职于中国新能源制造企业，深入掌握工厂生产流程、质量标准与清洁能源硬件技术规范。",
+        e5_role: "执行服务工程师（AKIJ CNG售后经理）",
+        e5_date: "2017年8月1日 – 2019年3月",
+        e5_meta: "Akij Motors（孟加拉国阿基吉集团旗下核心车企）• 孟加拉国达卡",
+        e5_ability: "核心能力：售后故障诊断、替代燃料系统与零配件供应链",
+        e5_desc: "主导售后技术支持、PLC控制设备运行维护、燃气发动机检修及CNG/替代燃料改装与服务监控；负责零配件进口、本地供应商协调及海外零部件厂商对接，全面提升商用车队出勤可靠性。",
+        e6_role: "初级轮机工程师（Junior Marine Engineer）",
+        e6_date: "2016年8月12日 – 2017年7月30日",
+        e6_meta: "Meghna Shipbuilders & Dockyard Ltd.（梅克纳工业集团）• 孟加拉国纳拉扬甘杰",
+        e6_ability: "核心能力：重型机械可靠性、船队维保管理与安全合规",
+        e6_desc: "统筹59艘船舶的船厂维修保养与运行监测，涵盖主推进发动机、发电机组、辅助系统及油轮货油泵，同时负责应急备件调配与工业安全合规管理。",
         acad_title: "学术成绩、奖学金荣誉与官方证书原件",
         acad_sub: "中孟两国八年正规工科高等教育背景——点击下方任意证书卡片可放大查看官方原件。",
         ac1_tag: "2019 – 2023 • 辽宁工程技术大学（中国）",
@@ -1432,12 +1537,12 @@
         c5_sub: "孟加拉国技术教育委员会（CGPA 3.40/4.00）",
         c6_title: "学历学位中文公证书（公证认证）",
         c6_sub: "孟加拉国轮机工程文凭官方中文公证翻译件",
-        print_note: "官方证书与实战相册说明：全部6份学历学位证书（含中文公证书原件）及国际展会、海外调研、工厂验厂高清照片均可在在线简历网页直接点击查看下载，亦可通过微信（nmjewel）或邮件随时索取完整原件压缩包。",
+        print_note: "官方证书与在职证明说明：全部6份学历学位证书（含中文公证书原件）及6家任职企业的盖章工作证明（Meghna Group、Akij Motors、湖南贝特、安徽灵韵通、山东雷迈、丰县世纪星）均可在面试或背景核查时通过微信（nmjewel）或邮件随时提供核验。",
         gal_title: "实战足迹与全球商务掠影",
         gal_sub: "深入国际展会、海外市场一线调研与全球客户合作现场。",
         g1_tag: "欧洲 • 国际展会",
         g1_title: "意大利米兰国际展会现场",
-        g1_desc: "向欧洲经销商展示新能源车型，收集欧洲市场外观配置及EEC认证技术反馈。",
+        g1_desc: "向欧洲经销商展示微型电动车及LSV系列车型，收集欧洲市场外观配置及EEC认证技术反馈。",
         g7_tag: "中国 • 政企高层外事接待",
         g7_title: "海外客户与中国政府领导高层会晤",
         g7_desc: "协调海外重点客户、中国制造企业与地方政府领导之间的跨境经贸合作交流。",
@@ -1464,14 +1569,14 @@
         r2_tag: "专业导师推荐 • 中国",
         r2_name: "魏晓华 讲师 (Wei Xiaohua)",
         r2_role: "讲师，机械工程学院 — 辽宁工程技术大学",
-        cta_title: "期待助力贵司实现产品升级与海外业绩增长",
-        cta_desc: "意向担任中国制造企业的产品经理、外贸技术负责人或海外业务总监，欢迎通过微信、WhatsApp或邮件直接联系。"
+        cta_title: "期待与贵司团队携手共拓全球市场",
+        cta_desc: "寻求中国及国际市场的长期产品经理、外贸技术负责人或海外业务拓展岗位，欢迎通过微信、WhatsApp或邮件交流沟通。"
       },
       it: {
         btn_pdf: "Salva PDF Compatto",
         badge: "Product Manager • Ingegnere Meccanico • Responsabile Commercio Estero",
         hero_title: "Colleghiamo Ricerca e Sviluppo, Design CAD e Mercati Globali",
-        hero_desc: "Ingegnere Meccanico e Navale con doppia laurea e oltre 7 anni in Cina nei settori Micro EV e LSV (2, 3 e 4 ruote, furgoni cargo a 3 ruote, golf cart), caravan, batterie LFP ed espansione B2B in Europa e Asia.",
+        hero_desc: "Ingegnere Meccanico e Navale con doppia laurea e 10 anni di esperienza tra ingegneria sul campo in Bangladesh e produzione/commercio estero in Cina nei settori Micro EV e LSV (2, 3 e 4 ruote, furgoni a 3 ruote, golf cart), caravan e batterie LFP.",
         btn_hire: "Parliamo di Collaborazione",
         btn_explore: "Vedi Titoli e Esperienza",
         meta_marital: "Stato Civile: Sposato (Stabile e Orientato al Lungo Termine)",
@@ -1480,41 +1585,59 @@
         stat1: "Laurea Ingegneria (Cina) + Diploma Navale",
         stat2: "GPA Pratico 4.26/4.5 e Borsa di Studio",
         stat3: "Inglese, Cinese, Bengalese, Hindi, Urdu",
-        stat4: "SolidWorks, Inventor, ANSYS e Impianti CKD",
-        bio_tag: "Percorso Ingegneristico • Dall'Assistenza sul Campo alla R&S in Cina",
-        bio_title: "Perché ho Scelto di Costruire la Mia Carriera in Cina",
-        bio_desc: "La mia formazione tecnica è iniziata con un Diploma quadriennale in Ingegneria Navale in Bangladesh (CGPA 3.40/4.00), seguito da ruoli ingegneristici presso Meghna Group of Industries (Ingegnere Navale di Cantiere) e AKIJ Motors (Ingegnere Assistenza Auto e After-Sales Service Manager). Dopo aver gestito officine, garanzie e ricambi sul campo, ho scelto di trasferirmi in Cina per conseguire una seconda laurea quadriennale in Ingegneria Meccanica presso la Liaoning Technical University, padroneggiando R&S e produzione direttamente alla fonte.",
+        stat4: "2016–2026 Esperienza Verificata R&S ed Export",
+        bio_tag: "Panoramica Professionale • Dall'Ingegneria sul Campo al Commercio Globale EV",
+        bio_title: "Unire Affidabilità Operativa e Capacità Produttiva Cinese",
+        bio_desc: "La mia carriera si è sviluppata in modo costante attraverso due mondi complementari: l'ingegneria sul campo in Bangladesh e la produzione e il commercio globale nel settore delle nuove energie in Cina. Iniziando nella manutenzione navale su 59 imbarcazioni presso Meghna Group e nell'assistenza veicoli commerciali presso Akij Motors, ho appreso direttamente cosa rende affidabile un mezzo e di cosa hanno bisogno le flotte dopo la consegna. Trasferendomi in Cina per conseguire la laurea in Ingegneria Meccanica presso la Liaoning Technical University ed entrare nel settore EV, traduco l'esperienza tecnica in esecuzione commerciale concreta.",
         vis_tag: "Filosofia Professionale • Collaborazione a 5–10 Anni",
-        vis_title: "Vincere le Sfide del Mercato Globale Insieme come Un'Unica Squadra",
-        vis_desc: "Cerco un'azienda manifatturiera ambiziosa in cui lavorare fianco a fianco con un team motivato di R&S e vendite per affrontare le sfide globali e conquistare quote di mercato internazionali insieme. Invece di cambiamenti a breve termine, desidero un percorso stabile di 5–10 anni basato sulla fiducia reciproca, dove il mio impegno ingegneristico e commerciale possa crescere e generare risultati duraturi.",
-        pillars_title: "Come Aiuto i Produttori a Crescere",
-        pillars_sub: "Una combinazione unica di diagnostica post-vendita, competenza tecnica in fabbrica e sviluppo commerciale B2B.",
-        p1_tag: "01 • Design Prodotto e CAD",
-        p1_title: "Stile Veicolo, Ottimizzazione BOM e R&S",
-        p1_desc: "Traduco le esigenze dei clienti esteri in progetti 3D CAD (SolidWorks/Inventor), ottimizzando la distinta base (BOM) e adattando veicoli elettrici e caravan agli standard locali.",
-        p2_tag: "02 • Vendite Globali e Fiere",
-        p2_title: "Espansione nei Mercati Europei ed Emergenti",
-        p2_desc: "Esperienza nella rappresentanza di fabbriche cinesi alle fiere internazionali (inclusa Milano), audit in fabbrica con buyer esteri, negoziazione contratti e omologazione EEC.",
-        p3_tag: "03 • Assemblaggio CKD e Post-Vendita",
-        p3_title: "Partnership Transfrontaliere CKD/SKD e Service",
-        p3_desc: "Strutturazione di linee di assemblaggio locale, controllo qualità (QC) e reti post-vendita/ricambi con partner esteri per ridurre i dazi e aumentare i volumi.",
-        exp_title: "Esperienza Professionale e Industriale",
-        exp_sub: "Progressione completa dall'assistenza navale e automotive alla leadership R&S ed export in Cina.",
-        e1_role: "Direttore Commercio Estero e Responsabile Progetti Internazionali",
-        e1_meta: "Tianjin Xingchang Electric Vehicle (HANIU) • Tianjin, Cina",
-        e1_desc: "Guida della strategia export, documentazione tecnica e sviluppo distributori esteri per l'intera gamma Micro EV e LSV: veicoli a 2, 3 e 4 ruote, furgoni a 3 ruote e golf cart.",
-        e2_role: "International Trade Manager (Strategia Tecnica e Prodotto)",
-        e2_meta: "Shandong Leimai New Energy Vehicle Industry • Shandong, Cina",
-        e2_desc: "Rappresentanza aziendale alla fiera internazionale di Milano, coordinamento BOM e adattamento veicoli tra R&S e clienti esteri, gestione completa degli ordini export.",
-        e3_role: "R&S Compressori EV e Ingegneria di Produzione",
-        e3_meta: "Settore Automotive e Nuove Energie in Cina • Cina",
-        e3_desc: "Esperienza pratica nello sviluppo di compressori termici per EV, integrazione batterie LFP, modellazione CAD/CAE e standard qualitativi produttivi.",
-        e4_role: "After-Sales Service Manager & Ingegnere Assistenza Auto",
-        e4_meta: "AKIJ Motors (AKIJ Group) • Bangladesh (Prima della Cina e Collaborazione EV CKD)",
-        e4_desc: "Direzione della diagnostica veicoli commerciali, manutenzione flotte, garanzie e logistica ricambi presso AKIJ Motors, uno dei principali produttori automotive ed EV del Bangladesh.",
-        e5_role: "Ingegnere Navale di Cantiere",
-        e5_meta: "Meghna Group of Industries (MGI) • Bangladesh",
-        e5_desc: "Manutenzione meccanica pesante, revisione della propulsione navale e ingegneria cantieristica all'interno di Meghna Group, uno dei maggiori conglomerati industriali dell'Asia meridionale.",
+        vis_title: "Crescere Insieme a un Team Dedicato nel Lungo Periodo",
+        vis_desc: "Desidero entrare a far parte di un'azienda manifatturiera lungimirante dove collaborare a stretto contatto con i colleghi di R&S, produzione e vendite per affrontare le sfide del mercato globale e ampliare la quota internazionale nel tempo. Preferisco un impegno stabile di 5–10 anni basato su rispetto reciproco e responsabilità condivisa.",
+        pillars_title: "Riepilogo delle Competenze Chiave",
+        pillars_sub: "Quattro pilastri concreti che collegano i team di ingegneria in fabbrica con distributori e flotte internazionali.",
+        p1_tag: "01 • Traduzione Fabbrica-Mercato",
+        p1_title: "Allineamento BOM e Specifiche Pratiche",
+        p1_desc: "Conversione del feedback di dealer e utenti finali in concetti 3D CAD (SolidWorks/Inventor), ottimizzazione BOM e miglioramenti mirati per le condizioni stradali locali.",
+        p2_tag: "02 • Export Completo e Conformità",
+        p2_title: "Fiere, Audit e Certificazioni",
+        p2_desc: "Gestione di fiere internazionali (Milano), audit in fabbrica con buyer esteri, certificazioni di esportazione e inserimento di distributori regionali.",
+        p3_tag: "03 • Affidabilità e Mentalità Post-Vendita",
+        p3_title: "Manutenibilità e Prontezza CKD/SKD",
+        p3_desc: "Basato sulla manutenzione reale di 59 navi e flotte commerciali CNG, garantendo che veicoli e kit CKD/SKD siano progettati per assistenza semplice e disponibilità ricambi.",
+        p4_tag: "04 • Esecuzione Interculturale",
+        p4_title: "Padronanza Tecnica e Commerciale in 5 Lingue",
+        p4_desc: "Comunicazione diretta tra ingegneri cinesi e acquirenti internazionali in Inglese, Cinese, Bengalese, Hindi e Urdu.",
+        exp_title: "Cronologia Esperienze Verificate (2016 – 2026)",
+        exp_sub: "Percorso cronologico allineato al 100% con i certificati aziendali timbrati e i permessi di lavoro in Cina.",
+        e1_role: "Foreign Trade Manager (外贸经理)",
+        e1_date: "14 Giu 2026 – 12 Ago 2026",
+        e1_meta: "Fengxian Shijixing New Energy Technology Co., Ltd. (丰县世纪星新能源科技有限公司) • Xuzhou, Jiangsu, Cina",
+        e1_ability: "Competenza Chiave: Strategia Export Autonoma e Sviluppo Nuovi Mercati",
+        e1_desc: "Gestione delle operazioni commerciali internazionali, pianificazione import/export, relazioni con clienti esteri ed espansione in nuovi mercati per veicoli e componenti a nuova energia.",
+        e2_role: "International Trade Manager (国际贸易经理)",
+        e2_date: "12 Apr 2025 – 5 Giu 2026",
+        e2_meta: "Shandong Leimai New Energy Vehicle Industry Co., Ltd. (山东雷迈新能源车业有限公司) • Jining, Shandong, Cina",
+        e2_ability: "Competenza Chiave: Strategia Tecnica di Prodotto, Allineamento R&S e Vendite Globali",
+        e2_desc: "Collegamento tra requisiti dei buyer esteri e team interni di R&S, acquisti e produzione per la gamma Micro EV e LSV (2, 3 e 4 ruote, furgoni a 3 ruote e golf cart). Analisi di mercato, revisione BOM, selezione componenti, certificazioni export, fiera di Milano, audit in fabbrica e formazione post-vendita.",
+        e3_role: "Foreign Trade Manager (外贸经理)",
+        e3_date: "20 Mar 2024 – 20 Mar 2025",
+        e3_meta: "Anhui Lingyuntong International Trade Co., Ltd. (安徽省灵韵通国际贸易有限公司) • Suzhou, Anhui, Cina",
+        e3_ability: "Competenza Chiave: Gestione Account B2B e Crescita Canali Esteri",
+        e3_desc: "Gestione completa dei flussi di commercio internazionale, mantenimento relazioni con clienti esteri a lungo termine ed esecuzione di strategie import/export.",
+        e4_role: "Ruolo Tecnico e Operativo — Settore Nuove Energie (Permesso di Lavoro Cina)",
+        e4_date: "Dic 2022 – Feb 2024",
+        e4_meta: "Hunan Beite New Energy Technology Co., Ltd. (湖南贝特新能源科技有限公司) • Yueyang, Hunan, Cina",
+        e4_ability: "Competenza Chiave: Manifattura Cinese Nuove Energie e Padronanza Tecnica",
+        e4_desc: "Attività formale nel settore manifatturiero delle nuove energie in Cina dopo la laurea in Ingegneria Meccanica, consolidando la conoscenza dei flussi produttivi e degli standard qualitativi.",
+        e5_role: "Executive Service Engineer (AKIJ CNG Service Manager)",
+        e5_date: "1 Ago 2017 – Mar 2019",
+        e5_meta: "Akij Motors (AKIJ Group) • Dacca, Bangladesh",
+        e5_ability: "Competenza Chiave: Diagnostica Post-Vendita, Sistemi a Carburante Alternativo e Ricambi",
+        e5_desc: "Guida del supporto tecnico, gestione impianti controllati da PLC, diagnostica motori a gas e monitoraggio conversioni CNG. Gestione importazione ricambi e fornitori esteri per migliorare l'affidabilità delle flotte.",
+        e6_role: "Junior Marine Engineer",
+        e6_date: "12 Ago 2016 – 30 Lug 2017",
+        e6_meta: "Meghna Shipbuilders & Dockyard Ltd. (Meghna Group of Industries) • Narayanganj, Bangladesh",
+        e6_ability: "Competenza Chiave: Affidabilità Meccanica Pesante, Manutenzione Flotte e Sicurezza",
+        e6_desc: "Supervisione della manutenzione in cantiere e monitoraggio operativo su 59 imbarcazioni: motori principali, generatori, sistemi ausiliari e pompe cargo, oltre a logistica ricambi d'emergenza e sicurezza.",
         acad_title: "Risultati Accademici, Borse di Studio e Certificati",
         acad_sub: "Otto anni di formazione ingegneristica formale tra Cina e Bangladesh — clicca su ogni certificato per ingrandire.",
         ac1_tag: "2019 – 2023 • Liaoning Technical University (Cina)",
@@ -1536,11 +1659,14 @@
         c4_sub: "GPA Pratico 4.26/4.5 • 154.5 Crediti",
         c5_title: "Diploma Ingegneria Navale",
         c5_sub: "Bangladesh Technical Education Board (3.40/4.00)",
+        c6_title: "Traduzione Notarile Cinese (公证书)",
+        c6_sub: "Traduzione Ufficiale Autenticata del Diploma",
+        print_note: "Documenti Verificati: Tutti i 6 certificati accademici e le lettere di referenza timbrate delle 6 aziende sono disponibili su richiesta tramite WeChat (nmjewel) o Email.",
         gal_title: "Attività sul Campo e Momenti Globali",
         gal_sub: "Esecuzione sul campo tra fiere internazionali, ricerche di mercato e partnership con i clienti.",
         g1_tag: "Europa • Fiera Internazionale",
         g1_title: "Esposizione Internazionale di Milano (Italia)",
-        g1_desc: "Presentazione dei modelli EV ai concessionari europei e raccolta di feedback tecnici ed EEC.",
+        g1_desc: "Presentazione dei modelli Micro EV e LSV ai concessionari europei e raccolta di feedback tecnici ed EEC.",
         g7_tag: "Cina • Delegazione Istituzionale",
         g7_title: "Incontro Buyer Esteri e Leadership Governativa Cinese",
         g7_desc: "Coordinamento del dialogo strategico tra buyer internazionali, fabbriche cinesi e autorità locali.",
@@ -1567,14 +1693,14 @@
         r2_tag: "Referenza Facoltà di Ingegneria • Cina",
         r2_name: "Wei Xiaohua (魏晓华)",
         r2_role: "Docente, Facoltà di Ingegneria Meccanica — Liaoning Technical University",
-        cta_title: "Pronto a Guidare lo Sviluppo Prodotto e l'Export",
-        cta_desc: "Disponibile per ruoli di Product Manager, Technical Export Lead e International Business Director. Contattami direttamente tramite WeChat, WhatsApp o Email."
+        cta_title: "Parliamo di Come Supportare la Crescita Globale del Vostro Team",
+        cta_desc: "Disponibile per ruoli a lungo termine come Product Manager, Technical Export Lead e International Business Development in Cina e sui mercati esteri."
       },
       es: {
         btn_pdf: "Guardar PDF Compacto",
         badge: "Product Manager • Ingeniero Mecánico • Director de Comercio Internacional",
         hero_title: "Conectando I+D Industrial en China, Diseño CAD y Mercados Globales",
-        hero_desc: "Ingeniero Mecánico y Naval con doble titulación y más de 7 años en China en Micro EV y LSV (vehículos de 2, 3 y 4 ruedas, furgonetas de carga de 3 ruedas y carritos de golf), caravanas, baterías LFP y expansión B2B.",
+        hero_desc: "Ingeniero Mecánico y Naval con doble titulación y 10 años de trayectoria combinada entre ingeniería de campo en Bangladés y manufactura y comercio global en China en Micro EV y LSV (2, 3 y 4 ruedas, furgonetas de carga de 3 ruedas y carritos de golf), caravanas y sistemas LFP.",
         btn_hire: "Hablemos de un Proyecto o Puesto",
         btn_explore: "Ver Títulos y Trayectoria",
         meta_marital: "Estado Civil: Casado (Estable y Comprometido)",
@@ -1583,41 +1709,59 @@
         stat1: "Ing. Mecánica (China) y Diploma Naval",
         stat2: "GPA Práctico 4.26/4.5 y Beca Universitaria",
         stat3: "Inglés, Chino, Bengalí, Hindi, Urdu",
-        stat4: "SolidWorks, Inventor, ANSYS y Plantas CKD",
-        bio_tag: "Trayectoria de Ingeniería • Del Servicio Técnico a la I+D en China",
-        bio_title: "Por Qué Desarrollé Mi Carrera de Ingeniería en China",
-        bio_desc: "Mi base técnica comenzó con un Diploma de 4 años en Ingeniería Naval en Bangladés (CGPA 3.40/4.00), seguido de puestos corporativos en Meghna Group of Industries (Ingeniero Naval de Astillero) y AKIJ Motors (Ingeniero Automotriz y Gerente de Servicio Posventa). Tras gestionar talleres, garantías y repuestos en campo, decidí mudarme a China para cursar una segunda carrera de 4 años —Ingeniería Mecánica y Automatización en la Universidad Técnica de Liaoning— para dominar la I+D vehicular y la manufactura desde su origen.",
+        stat4: "2016–2026 Trayectoria Verificada I+D y Export",
+        bio_tag: "Resumen Profesional • De la Ingeniería de Campo al Comercio Global EV",
+        bio_title: "Uniendo Confiabilidad Operativa con Ejecución Industrial en China",
+        bio_desc: "Mi carrera se ha construido de manera constante en dos entornos complementarios: la ingeniería de campo en Bangladés y la manufactura y el comercio global de nuevas energías en China. Comenzando en el mantenimiento marítimo de 59 embarcaciones en Meghna Group y el servicio técnico automotriz en Akij Motors, aprendí directamente qué hace confiable a la maquinaria y qué necesitan las flotas tras la entrega. Tras mudarme a China para graduarme en Ingeniería Mecánica en la Universidad Técnica de Liaoning e incorporarme al sector de nuevas energías, transformo ese conocimiento práctico en ejecución comercial estructurada.",
         vis_tag: "Filosofía Profesional • Alianza a 5–10 Años",
-        vis_title: "Ganar las Batallas del Mercado Global Juntos como Un Solo Equipo",
-        vis_desc: "Busco integrarme en una empresa fabricante ambiciosa donde pueda trabajar hombro con hombro junto a un equipo comprometido de I+D y ventas para superar los retos globales y conquistar mercados internacionales juntos. Más allá de cambios a corto plazo, busco un hogar profesional estable de 5 a 10 años donde la confianza mutua permita que mi esfuerzo en ingeniería y comercio exterior crezca y brille con resultados duraderos.",
-        pillars_title: "Cómo Impulso el Crecimiento de los Fabricantes",
-        pillars_sub: "Combinación única de experiencia en servicio posventa, dominio de I+D en fábricas chinas y ejecución comercial B2B.",
-        p1_tag: "01 • Diseño de Producto y CAD",
-        p1_title: "Diseño de Vehículos, BOM e I+D",
-        p1_desc: "Transformo las necesidades de compradores internacionales en conceptos 3D CAD (SolidWorks/Inventor), optimizando listas de materiales (BOM) y adaptando vehículos eléctricos y caravanas.",
-        p2_tag: "02 • Ventas Globales y Ferias",
-        p2_title: "Expansión en Europa y Mercados Emergentes",
-        p2_desc: "Experiencia representando fábricas chinas en ferias europeas (Milán), auditorías de fábrica con clientes internacionales, negociación de distribuidores y certificación EEC.",
-        p3_tag: "03 • Ensamblaje CKD y Posventa",
-        p3_title: "Alianzas Internacionales CKD/SKD y Posventa",
-        p3_desc: "Estructuración de acuerdos de ensamblaje local, control de calidad (QC) y redes de servicio posventa/repuestos con plantas extranjeras para escalar ventas.",
-        exp_title: "Trayectoria Industrial, Ingeniería y Liderazgo",
-        exp_sub: "Evolución profesional completa desde gestión de servicio automotriz y naval hasta liderazgo de I+D y exportación en China.",
-        e1_role: "Director de Comercio Exterior y Líder de Proyectos Internacionales",
-        e1_meta: "Tianjin Xingchang Electric Vehicle (HANIU) • Tianjin, China",
-        e1_desc: "Liderazgo de estrategia de exportación, paquetes de especificaciones técnicas y desarrollo de distribuidores internacionales para toda la línea Micro EV y LSV: 2, 3 y 4 ruedas, furgonetas de carga de 3 ruedas y carritos de golf.",
-        e2_role: "Gerente de Comercio Internacional (Estrategia Técnica y Producto)",
-        e2_meta: "Shandong Leimai New Energy Vehicle Industry • Shandong, China",
-        e2_desc: "Representación de la empresa en la feria internacional de Milán, coordinación de revisión de BOM y adaptación de vehículos entre I+D y distribuidores extranjeros.",
-        e3_role: "I+D de Compresores EV e Ingeniería de Manufactura",
-        e3_meta: "Sector Automotriz y Nuevas Energías en China • China",
-        e3_desc: "Experiencia práctica en I+D de compresores térmicos para vehículos eléctricos, integración de baterías LFP, modelado CAD/CAE y control de calidad en fábrica.",
-        e4_role: "Gerente de Servicio Posventa e Ingeniero de Servicio Automotriz",
-        e4_meta: "AKIJ Motors (AKIJ Group) • Bangladés (Antes de China y Colaboración EV CKD)",
-        e4_desc: "Dirección de diagnóstico de vehículos comerciales, mantenimiento de flotas, reclamos de garantía y logística de repuestos en AKIJ Motors, uno de los principales fabricantes automotrices y de EV en Bangladés.",
-        e5_role: "Ingeniero Naval (Astillero)",
-        e5_meta: "Meghna Group of Industries (MGI) • Bangladés",
-        e5_desc: "Ejecución de mantenimiento mecánico pesado, revisión de propulsión naval e ingeniería industrial en astillero dentro de Meghna Group, uno de los mayores conglomerados industriales del sur de Asia.",
+        vis_title: "Crecer Junto a un Equipo Comprometido a Largo Plazo",
+        vis_desc: "Busco integrarme en una empresa fabricante con visión de futuro donde colaborar estrechamente con los equipos de I+D, producción y ventas para resolver retos reales del mercado y ampliar la cuota internacional de forma sostenida. Valoro un compromiso estable de 5 a 10 años basado en el respeto mutuo y la responsabilidad compartida.",
+        pillars_title: "Resumen de Capacidades Clave",
+        pillars_sub: "Cuatro pilares prácticos que conectan a los equipos de ingeniería en fábrica con distribuidores y flotas internacionales.",
+        p1_tag: "01 • Traducción Fábrica-Mercado",
+        p1_title: "Alineación BOM y Especificaciones Prácticas",
+        p1_desc: "Conversión de comentarios de distribuidores y usuarios finales en conceptos 3D CAD (SolidWorks/Inventor), ajustes prácticos de BOM y mejoras adaptadas a cada mercado.",
+        p2_tag: "02 • Exportación Integral y Cumplimiento",
+        p2_title: "Ferias, Auditorías y Certificación",
+        p2_desc: "Gestión de exposiciones internacionales (Milán), auditorías de fábrica con compradores extranjeros, certificación de exportación e incorporación de distribuidores regionales.",
+        p3_tag: "03 • Confiabilidad y Mentalidad Posventa",
+        p3_title: "Facilidad de Servicio y Preparación CKD/SKD",
+        p3_desc: "Respaldado por el mantenimiento real de 59 embarcaciones y flotas comerciales CNG, asegurando que vehículos y kits CKD/SKD estén diseñados para fácil mantenimiento y disponibilidad de repuestos.",
+        p4_tag: "04 • Ejecución Intercultural",
+        p4_title: "Fluidez Técnica y Comercial en 5 Idiomas",
+        p4_desc: "Comunicación directa entre ingenieros de fábricas chinas y compradores internacionales en Inglés, Chino, Bengalí, Hindi y Urdu.",
+        exp_title: "Cronología de Experiencia Verificada (2016 – 2026)",
+        exp_sub: "Registro cronológico 100% alineado con los certificados laborales sellados y permisos de trabajo en China.",
+        e1_role: "Foreign Trade Manager (外贸经理)",
+        e1_date: "14 Jun 2026 – 12 Ago 2026",
+        e1_meta: "Fengxian Shijixing New Energy Technology Co., Ltd. (丰县世纪星新能源科技有限公司) • Xuzhou, Jiangsu, China",
+        e1_ability: "Capacidad Clave: Estrategia Autónoma de Exportación y Nuevos Mercados",
+        e1_desc: "Dirección de operaciones de comercio internacional, planificación de importación/exportación, relaciones con clientes extranjeros y expansión a nuevos mercados para vehículos y componentes de nueva energía.",
+        e2_role: "International Trade Manager (国际贸易经理)",
+        e2_date: "12 Abr 2025 – 5 Jun 2026",
+        e2_meta: "Shandong Leimai New Energy Vehicle Industry Co., Ltd. (山东雷迈新能源车业有限公司) • Jining, Shandong, China",
+        e2_ability: "Capacidad Clave: Estrategia Técnica de Producto, Alineación I+D y Ventas Globales",
+        e2_desc: "Conexión entre requisitos de compradores extranjeros y equipos internos de I+D, compras y producción en toda la gama Micro EV y LSV (2, 3 y 4 ruedas, furgonetas de carga de 3 ruedas y carritos de golf). Análisis de mercado, revisión de BOM, selección de componentes, certificación de exportación, feria de Milán, auditorías de fábrica y capacitación posventa.",
+        e3_role: "Foreign Trade Manager (外贸经理)",
+        e3_date: "20 Mar 2024 – 20 Mar 2025",
+        e3_meta: "Anhui Lingyuntong International Trade Co., Ltd. (安徽省灵韵通国际贸易有限公司) • Suzhou, Anhui, China",
+        e3_ability: "Capacidad Clave: Gestión de Cuentas B2B y Crecimiento de Canales",
+        e3_desc: "Gestión integral de flujos de comercio internacional, mantenimiento de cuentas de clientes extranjeros a largo plazo y ejecución de estrategias de importación/exportación.",
+        e4_role: "Rol Técnico y Operativo — Sector Nuevas Energías (Permiso de Trabajo China)",
+        e4_date: "Dic 2022 – Feb 2024",
+        e4_meta: "Hunan Beite New Energy Technology Co., Ltd. (湖南贝特新能源科技有限公司) • Yueyang, Hunan, China",
+        e4_ability: "Capacidad Clave: Manufactura China de Nuevas Energías y Fluidez Técnica",
+        e4_desc: "Desempeño formal dentro del sector manufacturero de nuevas energías en China tras finalizar mi Ingeniería Mecánica, consolidando el dominio de procesos industriales y estándares de calidad.",
+        e5_role: "Executive Service Engineer (AKIJ CNG Service Manager)",
+        e5_date: "1 Ago 2017 – Mar 2019",
+        e5_meta: "Akij Motors (AKIJ Group) • Daca, Bangladés",
+        e5_ability: "Capacidad Clave: Diagnóstico Posventa, Sistemas de Combustible Alternativo y Repuestos",
+        e5_desc: "Liderazgo de soporte técnico, operación de equipos controlados por PLC, diagnóstico de motores a gas y monitoreo de conversiones CNG. Gestión de importación de repuestos y coordinación con proveedores extranjeros.",
+        e6_role: "Junior Marine Engineer",
+        e6_date: "12 Ago 2016 – 30 Jul 2017",
+        e6_meta: "Meghna Shipbuilders & Dockyard Ltd. (Meghna Group of Industries) • Narayanganj, Bangladés",
+        e6_ability: "Capacidad Clave: Confiabilidad Mecánica Pesada, Mantenimiento de Flotas y Seguridad",
+        e6_desc: "Supervisión de mantenimiento en astillero y monitoreo operativo en 59 embarcaciones: motores principales de propulsión, generadores, sistemas auxiliares y bombas de carga, además de logística de repuestos de emergencia.",
         acad_title: "Resultados Académicos, Becas y Certificados Verificados",
         acad_sub: "Ocho años de formación superior en ingeniería entre China y Bangladés — haga clic en cualquier certificado para ampliarlo.",
         ac1_tag: "2019 – 2023 • Universidad Técnica de Liaoning (China)",
@@ -1641,12 +1785,12 @@
         c5_sub: "Junta de Educación Técnica de Bangladés (3.40/4.00)",
         c6_title: "Traducción Notarial al Chino (公证书)",
         c6_sub: "Traducción Oficial Notariada del Diploma",
-        print_note: "Documentos Verificados y Galería: Los 6 certificados oficiales (incluida la traducción notarial al chino) y las fotos de ferias internacionales están disponibles en el portafolio web o pueden solicitarse por WeChat (nmjewel) o Correo.",
+        print_note: "Documentos Verificados: Los 6 certificados académicos y las cartas laborales selladas de las 6 empresas están disponibles para verificación por WeChat (nmjewel) o Correo.",
         gal_title: "Trayectoria en Campo y Momentos Globales",
         gal_sub: "Ejecución presencial en ferias internacionales, investigación de mercados y alianzas con clientes.",
         g1_tag: "Europa • Exposición Internacional",
         g1_title: "Exposición Internacional de Milán (Italia)",
-        g1_desc: "Presentación de modelos EV a distribuidores europeos y recopilación de requisitos técnicos y EEC.",
+        g1_desc: "Presentación de modelos Micro EV y LSV a distribuidores europeos y recopilación de requisitos técnicos y EEC.",
         g7_tag: "China • Delegación Ejecutiva y Gubernamental",
         g7_title: "Cumbre con Compradores Extranjeros y Líderes de China",
         g7_desc: "Coordinación de diálogo comercial estratégico entre compradores internacionales, fábricas chinas y autoridades.",
@@ -1673,8 +1817,8 @@
         r2_tag: "Referencia de Ingeniería • China",
         r2_name: "Wei Xiaohua (魏晓华)",
         r2_role: "Profesor, Facultad de Ingeniería Mecánica — Universidad Técnica de Liaoning",
-        cta_title: "Listo para Liderar su Producto y Crecimiento Internacional",
-        cta_desc: "Disponible para puestos de Product Manager, Líder Técnico de Exportación y Director de Negocios Internacionales. Contácteme por WeChat, WhatsApp o Correo."
+        cta_title: "Conversemos Sobre Cómo Apoyar el Crecimiento Global de su Equipo",
+        cta_desc: "Disponible para puestos a largo plazo de Product Manager, Líder Técnico de Exportación y Desarrollo de Negocios Internacionales en China y mercados globales."
       }
     };
 
@@ -1719,7 +1863,7 @@
       items.forEach(el => observer.observe(el));
     }
 
-    /* Interactive Futuristic CAD Mesh Hero Background */
+    /* Green Energy & Automotive CAD Mesh Hero Background */
     function initHeroCanvas() {
       const canvas = document.getElementById('hero-canvas');
       if (!canvas) return;
@@ -1764,7 +1908,7 @@
 
           ctx.beginPath();
           ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(96, 165, 250, 0.65)';
+          ctx.fillStyle = 'rgba(52, 211, 153, 0.65)';
           ctx.fill();
 
           for (let j = i + 1; j < nodes.length; j++) {
@@ -1776,7 +1920,7 @@
               ctx.beginPath();
               ctx.moveTo(a.x, a.y);
               ctx.lineTo(b.x, b.y);
-              ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - dist / 135) * 0.22})`;
+              ctx.strokeStyle = `rgba(16, 185, 129, ${(1 - dist / 135) * 0.24})`;
               ctx.lineWidth = 0.85;
               ctx.stroke();
             }
@@ -1789,7 +1933,7 @@
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
             ctx.lineTo(mouse.x, mouse.y);
-            ctx.strokeStyle = `rgba(147, 197, 253, ${(1 - mdist / 170) * 0.45})`;
+            ctx.strokeStyle = `rgba(110, 231, 183, ${(1 - mdist / 170) * 0.48})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
