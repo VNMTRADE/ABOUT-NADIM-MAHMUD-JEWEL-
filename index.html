@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+html_code = """<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -6,268 +6,481 @@
   <title>MD Nadim Mahmud Jewel — Product Manager &amp; EV/Caravan Engineering Lead</title>
   <style>
     :root {
-      --navy: #0f172a;
+      --navy: #070d19;
+      --navy-mid: #0f172a;
       --slate: #1e293b;
       --accent: #2563eb;
+      --accent-glow: #38bdf8;
       --accent-light: #eff6ff;
       --text: #334155;
       --muted: #64748b;
-      --bg: #f8fafc;
+      --bg: #f1f5f9;
       --white: #ffffff;
-      --border: #e2e8f0;
+      --border: rgba(226, 232, 240, 0.9);
+      --glass-bg: rgba(255, 255, 255, 0.86);
+      --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
       color: var(--text);
-      background: var(--bg);
-      line-height: 1.6;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(37, 99, 235, 0.06) 0%, transparent 42%),
+        radial-gradient(circle at 88% 55%, rgba(56, 189, 248, 0.07) 0%, transparent 45%),
+        radial-gradient(circle at 30% 85%, rgba(15, 23, 42, 0.04) 0%, transparent 40%),
+        var(--bg);
+      background-attachment: fixed;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* Subtle CAD blueprint dot grid across page background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+      z-index: -1;
     }
 
     /* Top Navigation & Language Switcher */
     header {
-      background: var(--navy);
+      background: rgba(7, 13, 25, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       color: var(--white);
       position: sticky;
       top: 0;
       z-index: 100;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.16);
     }
     .nav-container {
-      max-width: 1100px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 0.9rem 1.5rem;
+      padding: 0.85rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 1rem;
+      gap: 0.85rem;
     }
     .brand {
-      font-weight: 700;
+      font-weight: 800;
       font-size: 1.05rem;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.6px;
       color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-glow);
+      box-shadow: 0 0 10px var(--accent-glow);
     }
     .brand span { color: #60a5fa; }
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
     .lang-bar {
       display: flex;
-      gap: 0.4rem;
+      gap: 0.35rem;
     }
     .lang-btn {
-      background: rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.07);
       color: #cbd5e1;
-      border: 1px solid rgba(255,255,255,0.15);
-      padding: 0.35rem 0.75rem;
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 0.35rem 0.7rem;
       border-radius: 6px;
       cursor: pointer;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      transition: all 0.2s;
+      transition: all 0.25s var(--ease-editorial);
     }
     .lang-btn:hover, .lang-btn.active {
       background: var(--accent);
       color: var(--white);
       border-color: var(--accent);
+      box-shadow: 0 0 14px rgba(37, 99, 235, 0.45);
+    }
+    .pdf-btn {
+      background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+      color: #ffffff;
+      border: 1px solid rgba(147, 197, 253, 0.45);
+      padding: 0.4rem 0.9rem;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 0.83rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+      transition: transform 0.25s var(--ease-editorial), box-shadow 0.25s var(--ease-editorial);
+    }
+    .pdf-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
     }
 
-    /* Hero Section */
+    /* Futuristic Animated Hero Section */
     .hero {
-      background: linear-gradient(135deg, var(--navy) 0%, var(--slate) 100%);
+      position: relative;
+      background: radial-gradient(ellipse at 20% 20%, #132347 0%, #091122 55%, #050914 100%);
       color: var(--white);
-      padding: 4.5rem 1.5rem;
+      padding: 5rem 1.5rem 4.75rem;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    }
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.72;
+    }
+    .hero-aurora {
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.24) 0%, rgba(56, 189, 248, 0.08) 45%, transparent 70%);
+      top: -140px;
+      right: -80px;
+      filter: blur(28px);
+      animation: auroraFloat 12s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    @keyframes auroraFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-45px, 35px) scale(1.12); }
     }
     .hero-inner {
-      max-width: 1100px;
+      position: relative;
+      z-index: 2;
+      max-width: 1140px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.5fr 1fr;
-      gap: 2.5rem;
+      grid-template-columns: 1.48fr 1fr;
+      gap: 2.75rem;
       align-items: center;
     }
     .badge {
-      display: inline-block;
-      background: rgba(37, 99, 235, 0.25);
-      border: 1px solid #60a5fa;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(37, 99, 235, 0.2);
+      border: 1px solid rgba(96, 165, 250, 0.5);
       color: #93c5fd;
-      padding: 0.3rem 0.85rem;
+      padding: 0.35rem 0.95rem;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
-      margin-bottom: 1rem;
+      margin-bottom: 1.15rem;
+      backdrop-filter: blur(8px);
     }
     .hero h1 {
-      font-size: 2.35rem;
-      line-height: 1.2;
-      margin-bottom: 1rem;
+      font-size: 2.45rem;
+      line-height: 1.18;
+      margin-bottom: 1.1rem;
       font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(180deg, #ffffff 30%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
     .hero p {
       color: #cbd5e1;
       font-size: 1.05rem;
-      margin-bottom: 1.75rem;
+      margin-bottom: 1.9rem;
+      max-width: 600px;
     }
     .hero-actions {
       display: flex;
-      gap: 1rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
     .btn-primary {
-      background: var(--accent);
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
       color: var(--white);
-      padding: 0.75rem 1.5rem;
-      border-radius: 8px;
+      padding: 0.78rem 1.55rem;
+      border-radius: 9px;
       text-decoration: none;
       font-weight: 600;
-      transition: background 0.2s;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
+      transition: transform 0.25s var(--ease-editorial), box-shadow 0.25s var(--ease-editorial);
     }
-    .btn-primary:hover { background: #1d4ed8; }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(56, 189, 248, 0.45);
+    }
     .btn-outline {
-      border: 1px solid rgba(255,255,255,0.3);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       color: var(--white);
-      padding: 0.75rem 1.5rem;
-      border-radius: 8px;
+      padding: 0.78rem 1.5rem;
+      border-radius: 9px;
       text-decoration: none;
       font-weight: 600;
+      backdrop-filter: blur(6px);
+      transition: background 0.25s var(--ease-editorial), border-color 0.25s var(--ease-editorial);
+    }
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: #60a5fa;
     }
     .profile-card {
       text-align: center;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.35rem;
+      position: relative;
+    }
+    .profile-ring {
+      display: inline-block;
+      padding: 5px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #2563eb, #818cf8);
+      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.42);
     }
     .profile-photo {
-      width: 145px;
-      height: 145px;
+      width: 146px;
+      height: 146px;
       object-fit: cover;
       object-position: top center;
       border-radius: 50%;
-      border: 3px solid #60a5fa;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      display: block;
       background: #ffffff;
     }
     .hero-stats {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 14px;
-      padding: 1.5rem;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(96, 165, 250, 0.24);
+      border-radius: 16px;
+      padding: 1.45rem;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1.25rem;
+      gap: 1.2rem;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
     }
     .stat-box h3 {
       font-size: 1.55rem;
       color: #60a5fa;
       margin-bottom: 0.15rem;
+      font-weight: 800;
     }
     .stat-box span {
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       color: #cbd5e1;
+      display: block;
+      line-height: 1.35;
     }
 
     /* Sections */
     section {
-      max-width: 1100px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 4rem 1.5rem;
+      padding: 4.25rem 1.5rem;
     }
     .section-title {
-      font-size: 1.75rem;
-      color: var(--navy);
-      margin-bottom: 0.5rem;
-      font-weight: 700;
+      font-size: 1.8rem;
+      color: var(--navy-mid);
+      margin-bottom: 0.45rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
     }
     .section-sub {
       color: var(--muted);
-      margin-bottom: 2.5rem;
+      margin-bottom: 2.35rem;
       max-width: 720px;
+      font-size: 1rem;
     }
 
-    /* 3-Pillar Grid */
+    /* Editorial Scroll-Reveal Animations (Smooth & Non-Generic) */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.8s var(--ease-editorial), transform 0.8s var(--ease-editorial);
+      will-change: opacity, transform;
+    }
+    .reveal-up.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 3-Pillar Glass Grid */
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 1.5rem;
     }
     .card {
-      background: var(--white);
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      border-radius: 14px;
+      padding: 1.85rem;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+      transition: transform 0.35s var(--ease-editorial), box-shadow 0.35s var(--ease-editorial), border-color 0.35s var(--ease-editorial);
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(37, 99, 235, 0.35);
+      box-shadow: 0 16px 36px rgba(37, 99, 235, 0.09);
     }
     .card-tag {
       color: var(--accent);
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      margin-bottom: 0.5rem;
+      letter-spacing: 0.7px;
+      margin-bottom: 0.55rem;
       display: block;
     }
     .card h3 {
-      color: var(--navy);
+      color: var(--navy-mid);
       font-size: 1.2rem;
       margin-bottom: 0.75rem;
+      font-weight: 700;
     }
     .card p { font-size: 0.95rem; color: var(--text); }
 
     /* Track Record */
     .timeline-item {
-      background: var(--white);
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
       border-left: 4px solid var(--accent);
       border-top: 1px solid var(--border);
       border-right: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
-      border-radius: 0 10px 10px 0;
-      padding: 1.5rem;
-      margin-bottom: 1.25rem;
+      border-radius: 0 12px 12px 0;
+      padding: 1.55rem 1.75rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.035);
+      transition: transform 0.3s var(--ease-editorial), border-color 0.3s var(--ease-editorial);
+    }
+    .timeline-item:hover {
+      transform: translateX(4px);
+      border-color: rgba(37, 99, 235, 0.35);
     }
     .timeline-item h4 {
-      color: var(--navy);
-      font-size: 1.1rem;
+      color: var(--navy-mid);
+      font-size: 1.12rem;
       margin-bottom: 0.25rem;
     }
     .timeline-meta {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--accent);
       font-weight: 600;
       margin-bottom: 0.6rem;
     }
 
-    /* Photo Gallery Grid */
+    /* Editorial Curtain-Reveal Photo Gallery */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 1.65rem;
     }
     .photo-card {
-      background: var(--white);
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.055);
       display: flex;
       flex-direction: column;
+      transition: transform 0.4s var(--ease-editorial), box-shadow 0.4s var(--ease-editorial), border-color 0.4s var(--ease-editorial);
     }
-    .photo-card img {
-      width: 100%;
-      height: auto;
+    .photo-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(37, 99, 235, 0.4);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.11);
+    }
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      background: #0b1220;
       aspect-ratio: 16 / 11;
-      object-fit: contain;
+      clip-path: inset(8% 0% 8% 0% round 6px);
+      opacity: 0.35;
+      transition: clip-path 0.95s var(--ease-editorial), opacity 0.85s var(--ease-editorial);
+    }
+    .photo-card.in-view .photo-frame {
+      clip-path: inset(0% 0% 0% 0% round 0px);
+      opacity: 1;
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
       display: block;
-      background: #0f172a;
       cursor: zoom-in;
-      transition: transform 0.25s ease;
+      transform: scale(1.08);
+      transition: transform 1.15s var(--ease-editorial);
     }
-    .photo-card img:hover {
-      transform: scale(1.015);
+    .photo-card.in-view .photo-frame img {
+      transform: scale(1);
     }
+    .photo-card:hover .photo-frame img {
+      transform: scale(1.045);
+    }
+    .photo-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.16) 50%, transparent 70%);
+      transform: translateX(-100%);
+      transition: transform 0.75s var(--ease-editorial);
+      pointer-events: none;
+    }
+    .photo-card:hover .photo-frame::after {
+      transform: translateX(100%);
+    }
+    .photo-caption {
+      padding: 1.25rem 1.4rem;
+      flex: 1;
+    }
+    .photo-tag {
+      display: inline-block;
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 0.22rem 0.65rem;
+      border-radius: 5px;
+      margin-bottom: 0.55rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .photo-caption h4 {
+      color: var(--navy-mid);
+      font-size: 1.06rem;
+      margin-bottom: 0.38rem;
+      font-weight: 700;
+    }
+    .photo-caption p {
+      font-size: 0.89rem;
+      color: var(--muted);
+    }
+
     /* Fullscreen Lightbox Modal */
     .lightbox {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.92);
+      background: rgba(7, 13, 25, 0.93);
+      backdrop-filter: blur(8px);
       z-index: 9999;
       align-items: center;
       justify-content: center;
@@ -279,54 +492,35 @@
       max-width: 95vw;
       max-height: 92vh;
       border-radius: 10px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
-    }
-    .photo-caption {
-      padding: 1.2rem 1.35rem;
-      flex: 1;
-    }
-    .photo-tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-light);
-      padding: 0.2rem 0.6rem;
-      border-radius: 4px;
-      margin-bottom: 0.5rem;
-      text-transform: uppercase;
-    }
-    .photo-caption h4 {
-      color: var(--navy);
-      font-size: 1.05rem;
-      margin-bottom: 0.35rem;
-    }
-    .photo-caption p {
-      font-size: 0.88rem;
-      color: var(--muted);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
     }
 
     /* Contact Box */
     .contact-box {
-      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 85% 20%, #172a54 0%, #091122 65%);
       color: var(--white);
-      border-radius: 16px;
-      padding: 3rem 2rem;
+      border-radius: 18px;
+      padding: 3.1rem 2rem;
       text-align: center;
+      border: 1px solid rgba(96, 165, 250, 0.25);
+      box-shadow: 0 20px 45px rgba(7, 13, 25, 0.22);
     }
-    .contact-box h2 { font-size: 1.8rem; margin-bottom: 0.75rem; }
-    .contact-box p { color: #cbd5e1; max-width: 620px; margin: 0 auto 1.75rem; }
+    .contact-box h2 { font-size: 1.85rem; margin-bottom: 0.75rem; }
+    .contact-box p { color: #cbd5e1; max-width: 640px; margin: 0 auto 1.85rem; }
     .contact-grid {
       display: flex;
       justify-content: center;
-      gap: 1.25rem;
+      gap: 1rem;
       flex-wrap: wrap;
       font-size: 0.95rem;
     }
     .contact-pill {
-      background: rgba(255,255,255,0.1);
-      padding: 0.75rem 1.35rem;
-      border-radius: 8px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      padding: 0.78rem 1.35rem;
+      border-radius: 10px;
       border: 1px solid rgba(255,255,255,0.18);
       color: var(--white);
       text-decoration: none;
@@ -346,7 +540,157 @@
 
     @media (max-width: 820px) {
       .hero-inner { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 1.85rem; }
+      .hero h1 { font-size: 1.9rem; }
+    }
+
+    /* ============================================================
+       COMPACT HR PRINT / SAVE-AS-PDF STYLESHEET (1-2 PAGE CLEAN CV)
+       ============================================================ */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 10mm 12mm;
+      }
+      body {
+        background: #ffffff !important;
+        color: #1e293b !important;
+        font-size: 9.5pt !important;
+        line-height: 1.4 !important;
+      }
+      body::before, header, #hero-canvas, .hero-aurora, .hero-actions, .lightbox {
+        display: none !important;
+      }
+      .reveal-up, .photo-card, .photo-frame, .photo-frame img {
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
+        transition: none !important;
+      }
+      .hero {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        padding: 0 0 10px 0 !important;
+        border-bottom: 2px solid #0f172a !important;
+        margin-bottom: 10px !important;
+      }
+      .hero-inner {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 14px !important;
+      }
+      .badge {
+        background: #eff6ff !important;
+        color: #1d4ed8 !important;
+        border: 1px solid #bfdbfe !important;
+        padding: 2px 8px !important;
+        font-size: 8pt !important;
+        margin-bottom: 4px !important;
+      }
+      .hero h1 {
+        background: none !important;
+        -webkit-text-fill-color: #0f172a !important;
+        color: #0f172a !important;
+        font-size: 16pt !important;
+        margin-bottom: 4px !important;
+      }
+      .hero p {
+        color: #334155 !important;
+        font-size: 9pt !important;
+        margin-bottom: 0 !important;
+      }
+      .profile-card { margin-bottom: 6px !important; }
+      .profile-ring { background: none !important; padding: 0 !important; box-shadow: none !important; }
+      .profile-photo {
+        width: 78px !important;
+        height: 78px !important;
+        border: 1.5px solid #0f172a !important;
+      }
+      .hero-stats {
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 6px 10px !important;
+        gap: 6px !important;
+        box-shadow: none !important;
+      }
+      .stat-box h3 { font-size: 10.5pt !important; color: #1d4ed8 !important; }
+      .stat-box span { font-size: 7.5pt !important; color: #334155 !important; }
+
+      section {
+        padding: 8px 0 !important;
+        max-width: 100% !important;
+      }
+      .section-title {
+        font-size: 11.5pt !important;
+        border-bottom: 1px solid #cbd5e1 !important;
+        padding-bottom: 2px !important;
+        margin-bottom: 6px !important;
+      }
+      .section-sub { display: none !important; }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 8px !important;
+      }
+      .card {
+        background: #ffffff !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 8px 10px !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .card h3 { font-size: 9.5pt !important; margin-bottom: 3px !important; }
+      .card p { font-size: 8.2pt !important; }
+
+      .timeline-item {
+        background: #ffffff !important;
+        padding: 6px 10px !important;
+        margin-bottom: 6px !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .timeline-item h4 { font-size: 9.8pt !important; }
+      .timeline-meta { font-size: 8pt !important; margin-bottom: 2px !important; }
+      .timeline-item p { font-size: 8.4pt !important; }
+
+      /* Compact 4-column photo strip so HR gets visual proof on 1-2 pages */
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 6px !important;
+      }
+      .photo-card {
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .photo-frame { aspect-ratio: 16 / 10 !important; }
+      .photo-caption { padding: 4px 6px !important; }
+      .photo-tag, .photo-caption p { display: none !important; }
+      .photo-caption h4 { font-size: 7.5pt !important; margin: 0 !important; line-height: 1.25 !important; }
+
+      #references .grid-3 {
+        grid-template-columns: 1fr 1fr !important;
+      }
+
+      .contact-box {
+        background: #f8fafc !important;
+        color: #0f172a !important;
+        border: 1.5px solid #0f172a !important;
+        padding: 8px 12px !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .contact-box h2 { font-size: 11pt !important; margin-bottom: 2px !important; }
+      .contact-box p { display: none !important; }
+      .contact-pill {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 3px 8px !important;
+        font-size: 8.5pt !important;
+      }
+      .contact-pill a { color: #1d4ed8 !important; }
+      footer { padding: 6px 0 0 0 !important; font-size: 7.5pt !important; }
     }
   </style>
 </head>
@@ -355,18 +699,26 @@
   <!-- Navigation -->
   <header>
     <div class="nav-container">
-      <div class="brand">MD NADIM MAHMUD <span>JEWEL</span></div>
-      <div class="lang-bar">
-        <button class="lang-btn active" data-lang="en" onclick="setLang('en')">English</button>
-        <button class="lang-btn" data-lang="zh" onclick="setLang('zh')">中文</button>
-        <button class="lang-btn" data-lang="it" onclick="setLang('it')">Italiano</button>
-        <button class="lang-btn" data-lang="es" onclick="setLang('es')">Español</button>
+      <div class="brand"><span class="brand-dot"></span>MD NADIM MAHMUD <span>JEWEL</span></div>
+      <div class="nav-controls">
+        <div class="lang-bar">
+          <button class="lang-btn active" data-lang="en" onclick="setLang('en')">English</button>
+          <button class="lang-btn" data-lang="zh" onclick="setLang('zh')">中文</button>
+          <button class="lang-btn" data-lang="it" onclick="setLang('it')">Italiano</button>
+          <button class="lang-btn" data-lang="es" onclick="setLang('es')">Español</button>
+        </div>
+        <button class="pdf-btn" onclick="window.print()" title="Print or Save Compact HR PDF">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-i18n="btn_pdf">Save Compact PDF</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
+  <!-- Hero with Interactive CAD Mesh Canvas -->
   <div class="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-aurora"></div>
     <div class="hero-inner">
       <div>
         <div class="badge" data-i18n="badge">Product Manager • Mechanical Engineer • Global Trade Lead</div>
@@ -379,7 +731,9 @@
       </div>
       <div>
         <div class="profile-card">
-          <img src="nadim.jpg" alt="MD Nadim Mahmud Jewel" class="profile-photo" />
+          <div class="profile-ring">
+            <img src="nadim.jpg" alt="MD Nadim Mahmud Jewel" class="profile-photo" />
+          </div>
         </div>
         <div class="hero-stats">
           <div class="stat-box">
@@ -404,21 +758,21 @@
   </div>
 
   <!-- 3 Core Pillars -->
-  <section id="value">
+  <section id="value" class="reveal-up">
     <h2 class="section-title" data-i18n="pillars_title">How I Help Manufacturers Grow</h2>
     <p class="section-sub" data-i18n="pillars_sub">A rare combination of engineering fluency on the factory floor and commercial execution with international distributors.</p>
     <div class="grid-3">
-      <div class="card">
+      <div class="card reveal-up">
         <span class="card-tag" data-i18n="p1_tag">01 • Product &amp; CAD Design</span>
         <h3 data-i18n="p1_title">Vehicle Styling, BOM &amp; R&amp;D Alignment</h3>
         <p data-i18n="p1_desc">Translating overseas buyer preferences into practical 3D CAD concepts (SolidWorks/Inventor), optimizing Bill of Materials (BOM), and adapting EVs and caravans for local road and climate conditions.</p>
       </div>
-      <div class="card">
+      <div class="card reveal-up">
         <span class="card-tag" data-i18n="p2_tag">02 • Global Sales &amp; Exhibitions</span>
         <h3 data-i18n="p2_title">European &amp; Emerging Market Expansion</h3>
         <p data-i18n="p2_desc">Experienced representing Chinese factories at European exhibitions (Milan), hosting international buyer factory audits, negotiating distributor agreements, and managing EEC/export certification.</p>
       </div>
-      <div class="card">
+      <div class="card reveal-up">
         <span class="card-tag" data-i18n="p3_tag">03 • Overseas Assembly Setup</span>
         <h3 data-i18n="p3_title">Cross-Border CKD/SKD Partnerships</h3>
         <p data-i18n="p3_desc">Structuring turnkey CKD/SKD assembly, warehousing, and QC workflows with major overseas manufacturing plants (such as Bangladesh) to scale volume while lowering import tariffs.</p>
@@ -427,37 +781,39 @@
   </section>
 
   <!-- Track Record -->
-  <section style="padding-top: 0;">
+  <section style="padding-top: 0;" class="reveal-up">
     <h2 class="section-title" data-i18n="exp_title">Industrial &amp; Leadership Track Record</h2>
     <p class="section-sub" data-i18n="exp_sub">Proven execution across Chinese manufacturing plants and international markets.</p>
 
-    <div class="timeline-item">
+    <div class="timeline-item reveal-up">
       <h4 data-i18n="e1_role">Foreign Trade Director &amp; Overseas Project Lead</h4>
       <div class="timeline-meta" data-i18n="e1_meta">Tianjin Xingchang Electric Vehicle (HANIU) • Tianjin, China</div>
       <p data-i18n="e1_desc">Led international go-to-market branding, technical specification packages, and overseas distributor onboarding for 2-wheeler and 3-wheeler electric vehicles.</p>
     </div>
 
-    <div class="timeline-item">
+    <div class="timeline-item reveal-up">
       <h4 data-i18n="e2_role">International Trade Manager (Technical &amp; Product Strategy)</h4>
       <div class="timeline-meta" data-i18n="e2_meta">Shandong Leimai New Energy Vehicle Industry • Shandong, China</div>
       <p data-i18n="e2_desc">Represented the factory at the Milan International Exhibition, coordinated BOM reviews and vehicle adaptations between R&amp;D and overseas dealers, and managed end-to-end export orders.</p>
     </div>
 
-    <div class="timeline-item">
+    <div class="timeline-item reveal-up">
       <h4 data-i18n="e3_role">EV Compressor R&amp;D &amp; Manufacturing Engineering</h4>
       <div class="timeline-meta" data-i18n="e3_meta">Chinese New Energy &amp; Automotive Sector • B.Eng. Mechanical Engineering (Liaoning Technical University)</div>
       <p data-i18n="e3_desc">Hands-on experience in EV thermal compressor R&amp;D, LFP battery pack integration, CAD/CAE modeling, and Chinese factory production quality systems.</p>
     </div>
   </section>
 
-  <!-- Field Track Record & Photo Gallery -->
-  <section id="gallery" style="padding-top: 0;">
+  <!-- Field Track Record & 7-Photo Gallery with Scroll-Linked Curtain Animation -->
+  <section id="gallery" style="padding-top: 0;" class="reveal-up">
     <h2 class="section-title" data-i18n="gal_title">Field Track Record &amp; Global Moments</h2>
     <p class="section-sub" data-i18n="gal_sub">On-site execution across international exhibitions, overseas market research, and client partnerships.</p>
 
-    <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));">
-      <div class="photo-card">
-        <img src="milan.jpg" alt="Milan International Exhibition (Italy)" onclick="openLightbox(this.src)" />
+    <div class="gallery-grid">
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="milan.jpg" alt="Milan International Exhibition (Italy)" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
         <div class="photo-caption">
           <span class="photo-tag" data-i18n="g1_tag">Europe • International Exhibition</span>
           <h4 data-i18n="g1_title">Milan International Exhibition (Italy)</h4>
@@ -465,8 +821,43 @@
         </div>
       </div>
 
-      <div class="photo-card">
-        <img src="cambodiatour.jpg" alt="Cambodia Market Research & Fleet Tour" onclick="openLightbox(this.src)" />
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="meetingwithforeignclientandchinesegovleader.jpg" alt="High-Level Foreign Client & Chinese Government Delegation" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
+        <div class="photo-caption">
+          <span class="photo-tag" data-i18n="g7_tag">China • Executive &amp; Gov Delegation</span>
+          <h4 data-i18n="g7_title">Foreign Buyer &amp; Chinese Government Leadership Summit</h4>
+          <p data-i18n="g7_desc">Coordinating strategic cross-border trade dialogue between international buyers, Chinese factory executives, and government leaders.</p>
+        </div>
+      </div>
+
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="office.jpg" alt="Overseas Client Factory Visits & Product Showcase" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
+        <div class="photo-caption">
+          <span class="photo-tag" data-i18n="g6_tag">China Factory • Global Partnerships</span>
+          <h4 data-i18n="g6_title">Overseas Client Factory Visits &amp; Product Showcase</h4>
+          <p data-i18n="g6_desc">Hosting international buyers in China, conducting production line audits, technical consultations, and CKD assembly negotiations.</p>
+        </div>
+      </div>
+
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="bdresearch.JPG" alt="Bangladesh EV Assembly & Market Field Research" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
+        <div class="photo-caption">
+          <span class="photo-tag" data-i18n="g4_tag">South Asia • CKD Assembly &amp; Market</span>
+          <h4 data-i18n="g4_title">Bangladesh Industrial &amp; EV Assembly Research</h4>
+          <p data-i18n="g4_desc">Structuring local 2-wheeler &amp; 3-wheeler CKD assembly operations, dealer distribution, and after-sales service hubs in Bangladesh.</p>
+        </div>
+      </div>
+
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="cambodiatour.jpg" alt="Cambodia Market Research & Fleet Tour" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
         <div class="photo-caption">
           <span class="photo-tag" data-i18n="g3_tag">Southeast Asia • Market Research</span>
           <h4 data-i18n="g3_title">Cambodia Market &amp; Fleet Research Tour</h4>
@@ -474,40 +865,53 @@
         </div>
       </div>
 
-      <div class="photo-card">
-        <img src="office.jpg" alt="Overseas Client Factory Visits & Product Showcase" onclick="openLightbox(this.src)" />
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="cambodiaroadsideresearch.jpg" alt="Cambodia Roadside Commercial EV Field Assessment" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
         <div class="photo-caption">
-          <span class="photo-tag" data-i18n="g6_tag">China Factory • Global Partnerships</span>
-          <h4 data-i18n="g6_title">Overseas Client Factory Visits &amp; Product Showcase</h4>
-          <p data-i18n="g6_desc">Hosting international buyers in China, conducting production line audits, technical consultations, and CKD assembly negotiations.</p>
+          <span class="photo-tag" data-i18n="g5_tag">Southeast Asia • Field Diagnostics</span>
+          <h4 data-i18n="g5_title">Cambodia Roadside Mobility &amp; Duty-Cycle Study</h4>
+          <p data-i18n="g5_desc">Inspecting real-world passenger &amp; cargo load patterns to optimize motor torque, suspension, and LFP battery range.</p>
+        </div>
+      </div>
+
+      <div class="photo-card reveal-up">
+        <div class="photo-frame">
+          <img src="cambodiaroadsideresearch2.jpg" alt="Cambodia Dealer & Charging Infrastructure Survey" loading="lazy" onclick="openLightbox(this.src)" />
+        </div>
+        <div class="photo-caption">
+          <span class="photo-tag" data-i18n="g2_tag">Southeast Asia • Channel Audit</span>
+          <h4 data-i18n="g2_title">Cambodia Dealer Network &amp; Charging Survey</h4>
+          <p data-i18n="g2_desc">Benchmarking competitor vehicle pricing, spare-parts availability, and local distributor readiness across regional hubs.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Academic & Technical References -->
-  <section id="references" style="padding-top: 0;">
+  <section id="references" style="padding-top: 0;" class="reveal-up">
     <h2 class="section-title" data-i18n="ref_title">Academic &amp; Technical References</h2>
     <p class="section-sub" data-i18n="ref_sub">Endorsements and verification contacts from university faculty and engineering mentors in China.</p>
     <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
-      <div class="card">
+      <div class="card reveal-up">
         <span class="card-tag" data-i18n="r1_tag">Academic Reference • China</span>
         <h3 data-i18n="r1_name">Professor Zhai Jianhua</h3>
-        <p style="font-weight: 600; color: var(--navy); margin-bottom: 0.4rem;" data-i18n="r1_role">Professor, Hunan Automotive Engineering Vocational University</p>
+        <p style="font-weight: 600; color: var(--navy-mid); margin-bottom: 0.4rem;" data-i18n="r1_role">Professor, Hunan Automotive Engineering Vocational University</p>
         <p style="font-size: 0.92rem; color: var(--muted);"><strong>Tel / WeChat:</strong> <a href="tel:+8613624182398" style="color: var(--accent); text-decoration: none;">+86 136 2418 2398</a></p>
       </div>
 
-      <div class="card">
+      <div class="card reveal-up">
         <span class="card-tag" data-i18n="r2_tag">Engineering Faculty Reference • China</span>
         <h3 data-i18n="r2_name">Wei Xiaohua (魏晓华)</h3>
-        <p style="font-weight: 600; color: var(--navy); margin-bottom: 0.4rem;" data-i18n="r2_role">Lecturer, School of Mechanical Engineering — Liaoning Technical University</p>
+        <p style="font-weight: 600; color: var(--navy-mid); margin-bottom: 0.4rem;" data-i18n="r2_role">Lecturer, School of Mechanical Engineering — Liaoning Technical University</p>
         <p style="font-size: 0.92rem; color: var(--muted);"><strong>Tel / WeChat:</strong> <a href="tel:+8613941811515" style="color: var(--accent); text-decoration: none;">+86 139 4181 1515</a></p>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" style="padding-top: 0;">
+  <section id="contact" style="padding-top: 0;" class="reveal-up">
     <div class="contact-box">
       <h2 data-i18n="cta_title">Ready to Lead Your Product &amp; International Growth</h2>
       <p data-i18n="cta_desc">Available for Product Manager, Technical Export Lead, and Overseas Business Director roles in China. Reach out directly via WeChat, WhatsApp, or Email.</p>
@@ -523,9 +927,15 @@
     © 2026 MD Nadim Mahmud Jewel — Product Management, Mechanical Engineering &amp; Global Trade
   </footer>
 
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightbox-img" src="" alt="Full View" />
+  </div>
+
   <script>
     const i18n = {
       en: {
+        btn_pdf: "Save Compact PDF",
         badge: "Product Manager • Mechanical Engineer • Global Trade Lead",
         hero_title: "Bridging Chinese Factory R&D, CAD Design & Global Markets",
         hero_desc: "Mechanical Engineering graduate (China) with 7+ years of hands-on experience in EVs, caravans, LFP batteries, and international B2B expansion across Europe, South Asia, and Africa.",
@@ -559,24 +969,27 @@
         e3_desc: "Hands-on experience in EV thermal compressor R&D, LFP battery pack integration, CAD/CAE modeling, and Chinese factory production quality systems.",
         gal_title: "Field Track Record & Global Moments",
         gal_sub: "On-site execution across international exhibitions, overseas market research, and client partnerships.",
-        g1_tag: "Europe • Exhibition",
+        g1_tag: "Europe • International Exhibition",
         g1_title: "Milan International Exhibition (Italy)",
-        g1_desc: "Presenting EV models to European dealers and gathering technical, styling, and EEC homologation feedback.",
-        g2_tag: "Europe • B2B Sales",
-        g2_title: "European Distributor & Fleet Consultations",
-        g2_desc: "Conducting live vehicle walkarounds and negotiating distribution specifications with EU partners in Milan.",
-        g3_tag: "Southeast Asia • Market Study",
-        g3_title: "Cambodia Market & Fleet Research",
-        g3_desc: "Evaluating local road conditions, commercial transport fleets, and battery/charging requirements on the ground.",
-        g4_tag: "Supply Chain • Trade Fairs",
-        g4_title: "International Trade Fairs & Spare Parts Sourcing",
-        g4_desc: "Coordinating automotive component suppliers, aftermarket parts selection, and export trade fair operations.",
-        g5_tag: "Engineering Roots",
-        g5_title: "Marine & Mechanical Engineering Foundation",
-        g5_desc: "4-year Marine Engineering Diploma training in heavy propulsion systems, diagnostics, and industrial discipline.",
-        g6_tag: "Factory Audits • Partnerships",
-        g6_title: "Global Buyer Factory Visits & CKD Deals",
-        g6_desc: "Hosting international partners in China and structuring cross-border distribution and CKD assembly agreements.",
+        g1_desc: "Presenting EV models to European dealers, leading technical spec reviews, and negotiating B2B distribution in Milan.",
+        g7_tag: "China • Executive & Gov Delegation",
+        g7_title: "Foreign Buyer & Chinese Government Leadership Summit",
+        g7_desc: "Coordinating strategic cross-border trade dialogue between international buyers, Chinese factory executives, and government leaders.",
+        g6_tag: "China Factory • Global Partnerships",
+        g6_title: "Overseas Client Factory Visits & Product Showcase",
+        g6_desc: "Hosting international buyers in China, conducting production line audits, technical consultations, and CKD assembly negotiations.",
+        g4_tag: "South Asia • CKD Assembly & Market",
+        g4_title: "Bangladesh Industrial & EV Assembly Research",
+        g4_desc: "Structuring local 2-wheeler & 3-wheeler CKD assembly operations, dealer distribution, and after-sales service hubs in Bangladesh.",
+        g3_tag: "Southeast Asia • Market Research",
+        g3_title: "Cambodia Market & Fleet Research Tour",
+        g3_desc: "Evaluating local road conditions, commercial EV fleets, dealer networks, and battery/charging requirements on the ground.",
+        g5_tag: "Southeast Asia • Field Diagnostics",
+        g5_title: "Cambodia Roadside Mobility & Duty-Cycle Study",
+        g5_desc: "Inspecting real-world passenger & cargo load patterns to optimize motor torque, suspension, and LFP battery range.",
+        g2_tag: "Southeast Asia • Channel Audit",
+        g2_title: "Cambodia Dealer Network & Charging Survey",
+        g2_desc: "Benchmarking competitor vehicle pricing, spare-parts availability, and local distributor readiness across regional hubs.",
         ref_title: "Academic & Technical References",
         ref_sub: "Endorsements and verification contacts from university faculty and engineering mentors in China.",
         r1_tag: "Academic Reference • China",
@@ -589,6 +1002,7 @@
         cta_desc: "Available for Product Manager, Technical Export Lead, and Overseas Business Director roles in China. Reach out directly via WeChat, WhatsApp, or Email."
       },
       zh: {
+        btn_pdf: "导出精简PDF简历",
         badge: "产品经理 • 机械工程师 • 国际业务负责人",
         hero_title: "连接中国工厂研发、CAD设计与全球海外市场",
         hero_desc: "中国机械工程本科毕业，拥有7年以上新能源电动车、房车、磷酸铁锂电池研发及欧洲、南亚、非洲国际B2B市场拓展实战经验。",
@@ -625,21 +1039,24 @@
         g1_tag: "欧洲 • 国际展会",
         g1_title: "意大利米兰国际展会现场",
         g1_desc: "向欧洲经销商展示新能源车型，收集欧洲市场外观配置及EEC认证技术反馈。",
-        g2_tag: "欧洲 • 经销商洽谈",
-        g2_title: "欧洲渠道商与车队客户深度沟通",
-        g2_desc: "在米兰展会现场进行实车讲解，与欧洲合作伙伴洽谈经销标准与定制需求。",
-        g3_tag: "东南亚 • 市场调研",
-        g3_title: "柬埔寨海外市场实地考察",
-        g3_desc: "深入当地考察道路交通状况、商用车队运营及电池充电配套需求。",
-        g4_tag: "供应链 • 贸易展会",
-        g4_title: "国际贸易展会与汽车零部件采购",
-        g4_desc: "协调核心零部件供应商、售后配件选型及国际外贸展会现场运营。",
-        g5_tag: "工程技术功底",
-        g5_title: "轮机与机械工程一线技术背景",
-        g5_desc: "四年制轮机工程专业训练，具备重型动力设备检修与严谨的工业现场管理经验。",
+        g7_tag: "中国 • 政企高层外事接待",
+        g7_title: "海外客户与中国政府领导高层会晤",
+        g7_desc: "协调海外重点客户、中国制造企业与地方政府领导之间的跨境经贸合作交流。",
         g6_tag: "验厂接待 • 战略合作",
-        g6_title: "海外客户中国验厂与CKD合作签约",
+        g6_title: "海外客户中国验厂与产品展示",
         g6_desc: "接待海外客户赴中国工厂考察，推动跨国经销及CKD散件组装合作落地。",
+        g4_tag: "南亚 • 本地化CKD组装调研",
+        g4_title: "孟加拉国工业与电动车组装市场调研",
+        g4_desc: "推动两轮及三轮电动车本地CKD组装线合作、经销商渠道建设及售后服务中心规划。",
+        g3_tag: "东南亚 • 市场调研",
+        g3_title: "柬埔寨海外市场与车队实地考察",
+        g3_desc: "深入当地考察道路交通状况、商用车队运营及电池充电配套需求。",
+        g5_tag: "东南亚 • 路况与工况评估",
+        g5_title: "柬埔寨道路通行与载重工况调研",
+        g5_desc: "实地测试客运及货运真实载重需求，为电机扭矩、悬挂及磷酸铁锂电池续航提供数据支持。",
+        g2_tag: "东南亚 • 渠道与充电配套",
+        g2_title: "柬埔寨经销商网络与充电设施考察",
+        g2_desc: "调研竞品定价体系、零配件供应能力及区域核心经销商合作意向。",
         ref_title: "推荐人与学术技术证明人",
         ref_sub: "来自中国高校机械与汽车工程院系导师的推荐与背景核实联系方式。",
         r1_tag: "高校推荐人 • 中国",
@@ -652,6 +1069,7 @@
         cta_desc: "意向担任中国制造企业的产品经理、外贸技术负责人或海外业务总监，欢迎通过微信、WhatsApp或邮件直接联系。"
       },
       it: {
+        btn_pdf: "Salva PDF Compatto",
         badge: "Product Manager • Ingegnere Meccanico • Responsabile Commercio Estero",
         hero_title: "Colleghiamo Ricerca e Sviluppo, Design CAD e Mercati Globali",
         hero_desc: "Laureato in Ingegneria Meccanica in Cina con oltre 7 anni di esperienza sul campo in veicoli elettrici (EV), caravan, batterie LFP ed espansione B2B in Europa, Asia e Africa.",
@@ -685,24 +1103,27 @@
         e3_desc: "Esperienza pratica nello sviluppo di compressori termici per EV, integrazione batterie LFP, modellazione CAD/CAE e standard qualitativi produttivi.",
         gal_title: "Attività sul Campo e Momenti Globali",
         gal_sub: "Esecuzione sul campo tra fiere internazionali, ricerche di mercato e partnership con i clienti.",
-        g1_tag: "Europa • Fiera",
+        g1_tag: "Europa • Fiera Internazionale",
         g1_title: "Esposizione Internazionale di Milano (Italia)",
         g1_desc: "Presentazione dei modelli EV ai concessionari europei e raccolta di feedback tecnici ed EEC.",
-        g2_tag: "Europa • Vendite B2B",
-        g2_title: "Consulenza con Distributori e Flotte Europee",
-        g2_desc: "Presentazioni tecniche dal vivo e negoziazione delle specifiche con partner europei a Milano.",
-        g3_tag: "Sud-Est Asiatico • Ricerca",
-        g3_title: "Ricerca di Mercato in Cambogia",
-        g3_desc: "Analisi delle condizioni stradali locali, flotte commerciali e infrastrutture di ricarica.",
-        g4_tag: "Supply Chain • Fiere",
-        g4_title: "Fiere Internazionali e Ricambi Automotive",
-        g4_desc: "Coordinamento fornitori di componenti, selezione ricambi e gestione stand fieristici.",
-        g5_tag: "Radici Ingegneristiche",
-        g5_title: "Esperienza in Ingegneria Navale e Meccanica",
-        g5_desc: "Diploma quadriennale in Ingegneria Navale con esperienza su motori, diagnostica e manutenzione.",
+        g7_tag: "Cina • Delegazione Istituzionale",
+        g7_title: "Incontro Buyer Esteri e Leadership Governativa Cinese",
+        g7_desc: "Coordinamento del dialogo strategico tra buyer internazionali, fabbriche cinesi e autorità locali.",
         g6_tag: "Audit Fabbrica • Partnership",
         g6_title: "Visite Buyer Esteri e Accordi CKD",
         g6_desc: "Accoglienza partner internazionali in Cina e sviluppo accordi di distribuzione e assemblaggio CKD.",
+        g4_tag: "Asia Meridionale • Assemblaggio CKD",
+        g4_title: "Ricerca Industriale e Assemblaggio EV in Bangladesh",
+        g4_desc: "Sviluppo di linee di assemblaggio locale CKD per veicoli a 2 e 3 ruote e rete post-vendita.",
+        g3_tag: "Sud-Est Asiatico • Ricerca",
+        g3_title: "Ricerca di Mercato e Flotte in Cambogia",
+        g3_desc: "Analisi delle condizioni stradali locali, flotte commerciali e infrastrutture di ricarica.",
+        g5_tag: "Sud-Est Asiatico • Diagnostica",
+        g5_title: "Studio Stradale e Cicli di Carico in Cambogia",
+        g5_desc: "Valutazione sul campo di carico passeggeri/merci per ottimizzare coppia motore e batterie LFP.",
+        g2_tag: "Sud-Est Asiatico • Rete Dealer",
+        g2_title: "Analisi Rete Concessionari e Ricarica in Cambogia",
+        g2_desc: "Analisi prezzi concorrenti, disponibilità ricambi e sviluppo distributori regionali.",
         ref_title: "Referenze Accademiche e Tecniche",
         ref_sub: "Contatti di verifica e referenze da parte di docenti universitari di ingegneria in Cina.",
         r1_tag: "Referenza Accademica • Cina",
@@ -715,6 +1136,7 @@
         cta_desc: "Disponibile per ruoli di Product Manager, Technical Export Lead e International Business Director. Contattami direttamente tramite WeChat, WhatsApp o Email."
       },
       es: {
+        btn_pdf: "Guardar PDF Compacto",
         badge: "Product Manager • Ingeniero Mecánico • Director de Comercio Internacional",
         hero_title: "Conectando I+D Industrial en China, Diseño CAD y Mercados Globales",
         hero_desc: "Ingeniero Mecánico graduado en China con más de 7 años de experiencia práctica en vehículos eléctricos (EV), caravanas, baterías LFP y expansión B2B en Europa, Asia y África.",
@@ -748,24 +1170,27 @@
         e3_desc: "Experiencia práctica en I+D de compresores térmicos para vehículos eléctricos, integración de baterías LFP, modelado CAD/CAE y control de calidad en fábrica.",
         gal_title: "Trayectoria en Campo y Momentos Globales",
         gal_sub: "Ejecución presencial en ferias internacionales, investigación de mercados y alianzas con clientes.",
-        g1_tag: "Europa • Exposición",
+        g1_tag: "Europa • Exposición Internacional",
         g1_title: "Exposición Internacional de Milán (Italia)",
         g1_desc: "Presentación de modelos EV a distribuidores europeos y recopilación de requisitos técnicos y EEC.",
-        g2_tag: "Europa • Ventas B2B",
-        g2_title: "Consultoría con Distribuidores y Flotas Europeas",
-        g2_desc: "Demostraciones técnicas en vivo y negociación de especificaciones con socios europeos en Milán.",
-        g3_tag: "Sudeste Asiático • Estudio",
-        g3_title: "Investigación de Mercado en Camboya",
-        g3_desc: "Evaluación en terreno de condiciones viales, flotas comerciales e infraestructura de carga.",
-        g4_tag: "Cadena de Suministro • Ferias",
-        g4_title: "Ferias Internacionales y Repuestos Automotrices",
-        g4_desc: "Coordinación de proveedores de componentes, selección de repuestos y operación en ferias.",
-        g5_tag: "Base de Ingeniería",
-        g5_title: "Formación en Ingeniería Naval y Mecánica",
-        g5_desc: "Diploma de 4 años en Ingeniería Naval con experiencia en sistemas de propulsión y diagnóstico.",
+        g7_tag: "China • Delegación Ejecutiva y Gubernamental",
+        g7_title: "Cumbre con Compradores Extranjeros y Líderes de China",
+        g7_desc: "Coordinación de diálogo comercial estratégico entre compradores internacionales, fábricas chinas y autoridades.",
         g6_tag: "Auditorías • Alianzas",
         g6_title: "Visitas de Compradores en China y Acuerdos CKD",
         g6_desc: "Recepción de socios internacionales en China y estructuración de acuerdos de ensamblaje CKD.",
+        g4_tag: "Asia del Sur • Ensamblaje CKD",
+        g4_title: "Investigación Industrial y Ensamblaje EV en Bangladés",
+        g4_desc: "Estructuración de líneas locales de ensamblaje CKD de 2 y 3 ruedas, distribución y servicio posventa.",
+        g3_tag: "Sudeste Asiático • Estudio",
+        g3_title: "Investigación de Mercado y Flotas en Camboya",
+        g3_desc: "Evaluación en terreno de condiciones viales, flotas comerciales e infraestructura de carga.",
+        g5_tag: "Sudeste Asiático • Diagnóstico",
+        g5_title: "Estudio Vial y Ciclos de Carga en Camboya",
+        g5_desc: "Inspección de patrones reales de carga para optimizar torque de motor, suspensión y baterías LFP.",
+        g2_tag: "Sudeste Asiático • Red Comercial",
+        g2_title: "Estudio de Distribuidores e Infraestructura en Camboya",
+        g2_desc: "Análisis de precios de competencia, repuestos disponibles y preparación de distribuidores locales.",
         ref_title: "Referencias Académicas y Técnicas",
         ref_sub: "Contactos de verificación y recomendación de profesores universitarios de ingeniería en China.",
         r1_tag: "Referencia Académica • China",
@@ -793,24 +1218,127 @@
       });
     }
 
-    window.addEventListener('DOMContentLoaded', () => {
-      const saved = localStorage.getItem('portfolioLang');
-      const browser = navigator.language.slice(0, 2);
-      const initial = saved || (['en', 'zh', 'it', 'es'].includes(browser) ? browser : 'en');
-      setLang(initial);
-    });
-  </script>
-  <!-- Image Lightbox -->
-  <div id="lightbox" class="lightbox" onclick="this.classList.remove('open')">
-    <img id="lightbox-img" src="" alt="Full View" />
-  </div>
-
-  <script>
     function openLightbox(src) {
       const lb = document.getElementById('lightbox');
       document.getElementById('lightbox-img').src = src;
       lb.classList.add('open');
     }
+
+    /* Editorial Scroll-Reveal Observer */
+    function initScrollReveal() {
+      const items = document.querySelectorAll('.reveal-up');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(el => el.classList.add('in-view'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, idx) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add('in-view');
+            }, Math.min(idx * 65, 260));
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      items.forEach(el => observer.observe(el));
+    }
+
+    /* Interactive Futuristic CAD Mesh Hero Background */
+    function initHeroCanvas() {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width, height, nodes = [];
+      const mouse = { x: -9999, y: -9999 };
+
+      function resize() {
+        width = canvas.width = canvas.offsetWidth;
+        height = canvas.height = canvas.offsetHeight;
+        const count = Math.min(Math.floor((width * height) / 18000), 65);
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.42,
+          vy: (Math.random() - 0.5) * 0.42,
+          r: Math.random() * 1.8 + 1.1
+        }));
+      }
+
+      window.addEventListener('resize', resize);
+      canvas.parentElement.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      canvas.parentElement.addEventListener('mouseleave', () => {
+        mouse.x = -9999;
+        mouse.y = -9999;
+      });
+
+      resize();
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx;
+          a.y += a.vy;
+          if (a.x < 0 || a.x > width) a.vx *= -1;
+          if (a.y < 0 || a.y > height) a.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(96, 165, 250, 0.65)';
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dx = a.x - b.x;
+            const dy = a.y - b.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < 135) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - dist / 135) * 0.22})`;
+              ctx.lineWidth = 0.85;
+              ctx.stroke();
+            }
+          }
+
+          const mdx = a.x - mouse.x;
+          const mdy = a.y - mouse.y;
+          const mdist = Math.hypot(mdx, mdy);
+          if (mdist < 170) {
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(147, 197, 253, ${(1 - mdist / 170) * 0.45})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+        requestAnimationFrame(draw);
+      }
+      draw();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const saved = localStorage.getItem('portfolioLang');
+      const browser = navigator.language.slice(0, 2);
+      const initial = saved || (['en', 'zh', 'it', 'es'].includes(browser) ? browser : 'en');
+      setLang(initial);
+      initScrollReveal();
+      initHeroCanvas();
+    });
   </script>
 </body>
 </html>
+"""
+
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(html_code)
+
+print("Saved final index.html successfully. Length:", len(html_code))
